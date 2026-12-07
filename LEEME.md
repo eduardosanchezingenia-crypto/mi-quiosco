@@ -53,9 +53,10 @@ Es la que ven otras personas: el mismo contenido que la tuya **más** las fuente
 **«Recomendaciones de edulinchi»** (Hora 25 y Sastre y Maldonado), que tiene pestaña propia,
 chip de tema y el sello «Recomienda edulinchi» en la portada. En tu ventana no aparece.
 
-- **Está publicada en GitHub Pages** (el enlace está en el repositorio de GitHub, pestaña
-  «Settings → Pages»). No depende de tu ordenador: GitHub la recopila cada mañana hacia las 7 y la
-  publica. Quien la abra en Chrome/Edge puede instalarla como app (icono de instalar en la barra de
+- **Enlace para compartir:** https://eduardosanchezingenia-crypto.github.io/mi-quiosco/
+  (repositorio: https://github.com/eduardosanchezingenia-crypto/mi-quiosco).
+  No depende de tu ordenador: GitHub la recopila cada mañana hacia las 7 y la publica.
+  Si un día falla, en el repositorio → «Actions» → «Actualizar y publicar» → «Run workflow». Quien la abra en Chrome/Edge puede instalarla como app (icono de instalar en la barra de
   direcciones, o en el móvil «Añadir a pantalla de inicio»). Cada persona tiene sus propias
   «nuevas», lo ya abierto y por dónde iba en cada audio.
 - **Sigue tu configuración:** cada mañana, tras tu actualización, `publicar.py` sube a GitHub lo que
