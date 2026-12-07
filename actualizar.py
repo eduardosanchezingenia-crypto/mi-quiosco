@@ -58,21 +58,34 @@ def cargar_config() -> dict:
         return tomllib.load(f)
 
 
+# Como mucho 2 descargas a la vez de una misma web: con más, algunos periódicos (p. ej. EL PAÍS)
+# toman la ráfaga por un robot y responden 403, sobre todo desde servidores como los de GitHub.
+_por_web: dict[str, threading.BoundedSemaphore] = {}
+_bloqueo_webs = threading.Lock()
+
+
+def _turno(url: str) -> threading.BoundedSemaphore:
+    web = (urllib.parse.urlsplit(url).hostname or "").lower()
+    with _bloqueo_webs:
+        return _por_web.setdefault(web, threading.BoundedSemaphore(2))
+
+
 def descargar(url: str, limite: int = 3_000_000, timeout: int = 20, intentos: int = 2) -> bytes:
     req = urllib.request.Request(url, headers=CABECERAS)
-    for i in range(intentos):
-        try:
-            with urllib.request.urlopen(req, timeout=timeout) as r:
-                return r.read(limite)
-        except urllib.error.HTTPError as e:
-            # «Demasiadas peticiones» o fallo temporal del servidor: esperar y reintentar.
-            if e.code in (429, 500, 502, 503, 504) and i < intentos - 1:
-                time.sleep(3 + 4 * i)
-                continue
-            raise  # 403/404… no mejora reintentando
-        except Exception:  # noqa: BLE001 — cortes de red puntuales
-            if i == intentos - 1:
-                raise
+    with _turno(url):
+        for i in range(intentos):
+            try:
+                with urllib.request.urlopen(req, timeout=timeout) as r:
+                    return r.read(limite)
+            except urllib.error.HTTPError as e:
+                # Bloqueo por ráfaga, «demasiadas peticiones» o fallo temporal: pausa y otro intento.
+                if e.code in (403, 429, 500, 502, 503, 504) and i < intentos - 1:
+                    time.sleep(3 + 4 * i)
+                    continue
+                raise  # 404… no mejora reintentando
+            except Exception:  # noqa: BLE001 — cortes de red puntuales
+                if i == intentos - 1:
+                    raise
     raise RuntimeError("inalcanzable")
 
 
