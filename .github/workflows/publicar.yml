@@ -1,0 +1,82 @@
+# Versión compartida de Mi Quiosco: cada mañana recopila los últimos 7 días y publica la web
+# en GitHub Pages. También se ejecuta al subir cambios (p. ej. en fuentes.toml) y a mano
+# desde la pestaña «Actions» → «Actualizar y publicar» → «Run workflow».
+name: Actualizar y publicar
+
+on:
+  schedule:
+    - cron: "15 5 * * *"   # 06:15 en invierno, 07:15 en verano (hora de Madrid); GitHub puede retrasarlo un rato
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write   # guardar lo recopilado en la rama «datos»
+  pages: write      # publicar la web
+  id-token: write
+  actions: write    # mantener activa la tarea diaria
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    env:
+      TZ: Europe/Madrid
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Recuperar lo recopilado otros días
+        run: |
+          mkdir -p datos
+          if git fetch -q --depth=1 origin datos; then
+            git show FETCH_HEAD:compartida.json > datos/compartida.json || rm -f datos/compartida.json
+            git show FETCH_HEAD:paywall_cache.json > datos/paywall_cache.json || rm -f datos/paywall_cache.json
+          fi
+
+      - name: Recopilar contenido
+        run: python actualizar.py --automatica --compartida
+
+      - name: Guardar lo recopilado en la rama «datos»
+        run: |
+          mkdir /tmp/datos
+          cp datos/compartida.json datos/paywall_cache.json /tmp/datos/
+          cd /tmp/datos
+          git init -q -b datos
+          git add .
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -qm "Contenido del $(date +%F)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" datos
+
+      - name: Preparar la web
+        run: |
+          mkdir sitio
+          cp -r web/. sitio/
+          cp datos/compartida.json sitio/datos.json
+          echo 'window.QUIOSCO = { estatico: true, datos: "datos.json" };' > sitio/modo.js
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: sitio
+
+      - id: despliegue
+        uses: actions/deploy-pages@v5
+
+      - name: Mantener activa la tarea diaria
+        # GitHub apaga las tareas programadas tras 60 días sin actividad en el repositorio.
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/publicar.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}

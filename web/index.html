@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#141821">
+  <meta name="description" content="Podcasts, radio, vídeo y columnas de los últimos 7 días, solo lo que está en abierto.">
+  <title>Mi Quiosco</title>
+  <link rel="icon" type="image/png" href="icono.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icono-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Quiosco">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="cabecera">
+    <svg class="ornamento" viewBox="0 0 420 220" aria-hidden="true">
+      <circle cx="300" cy="120" r="92" fill="var(--g0)"/>
+      <path d="M120 220 A110 110 0 0 1 340 220 Z" fill="var(--g1)"/>
+      <circle cx="372" cy="58" r="38" fill="none" stroke="var(--g2)" stroke-width="10"/>
+      <rect x="190" y="18" width="58" height="58" fill="var(--g3)" transform="rotate(14 219 47)"/>
+      <path d="M40 200 L92 108 L144 200 Z" fill="var(--g2)"/>
+    </svg>
+    <div class="mancheta">
+      <p class="edicion"><span id="fecha-hoy"></span><span class="punto-sep" aria-hidden="true">◆</span><span id="numero"></span></p>
+      <h1 class="logo">Mi <em>Quiosco</em></h1>
+      <p id="semana" class="semana">Cargando…</p>
+    </div>
+    <div class="acciones">
+      <div id="estado" class="estado" aria-live="polite"></div>
+      <button id="btn-actualizar" class="btn-actualizar" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Actualizar ahora</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="sumario" id="cifras" aria-label="Resumen de lo que hay"></section>
+
+  <nav class="barra">
+    <div class="barra-izq">
+      <div class="vistas" role="group" aria-label="Vista">
+        <button type="button" class="vista" data-vista="feed">Portada</button>
+        <button type="button" class="vista" data-vista="fuentes">Por fuentes</button>
+      </div>
+      <div class="pestanas" role="tablist" id="pestanas"></div>
+    </div>
+    <label class="buscar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="buscador" class="buscador" type="search" placeholder="Buscar…  (tecla /)" aria-label="Buscar por título, resumen o fuente">
+    </label>
+  </nav>
+  <div class="chips" id="chips"></div>
+
+  <main id="contenido" class="contenido"></main>
+
+  <footer class="pie">
+    <p id="pie-pago"></p>
+    <p>Solo se muestra contenido de acceso gratuito: los artículos marcados por su periódico como de pago, o que no se pueden abrir, se descartan solos.
+    <span class="solo-local">Las fuentes se editan en <code>fuentes.toml</code>.</span></p>
+  </footer>
+
+  <div id="reproductor" class="reproductor" hidden>
+    <img id="rep-img" class="rep-img" alt="">
+    <div class="rep-info">
+      <span class="rep-fuente" id="rep-fuente"></span>
+      <span class="rep-titulo" id="rep-titulo"></span>
+    </div>
+    <audio id="audio" controls preload="none"></audio>
+    <button id="rep-velocidad" class="rep-velocidad" type="button" title="Velocidad de reproducción">1×</button>
+    <button id="rep-cerrar" class="rep-cerrar" type="button" aria-label="Cerrar reproductor">×</button>
+  </div>
+
+  <script src="modo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

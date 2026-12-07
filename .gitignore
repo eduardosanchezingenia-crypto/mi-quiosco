@@ -1,0 +1,8 @@
+# Solo para tu ordenador: no se sube a GitHub.
+datos/
+lanzador/
+Iniciar.bat
+programar_diaria.ps1
+__pycache__/
+*.pyc
+*.tmp

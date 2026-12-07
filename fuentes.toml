@@ -1,0 +1,486 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  MI QUIOSCO · archivo de fuentes
+#
+#  Para AÑADIR una fuente: copia un bloque [[fuente]] parecido, cambia los datos
+#  y pulsa «Actualizar ahora» en la app (no hace falta reiniciarla).
+#  Para QUITAR una fuente: bórrala, o ponle  activa = false
+#
+#  Campos de cada [[fuente]]:
+#    nombre   → lo que verás en la tarjeta
+#    seccion  → "audio" (Escuchar y ver) o "prensa" (Leer)
+#    grupo    → tema (las fuentes con el mismo grupo van juntas, también entre secciones)
+#    tipo     → "podcast"  : feed RSS de un podcast (lo da Apple Podcasts, iVoox, etc.)
+#               "youtube"  : canal de YouTube (pon canal = "UC…", el ID del canal)
+#               "rss"      : feed RSS/Atom de una web o periódico
+#               "autor"    : busca en prensa los artículos firmados por esa persona
+#    url      → dirección del feed (no hace falta en "youtube" ni en "autor")
+#    web      → página de la fuente, para el enlace «Ir a la fuente»
+#
+#  Opcionales:
+#    filtro = "texto|otro"      solo entradas cuyo título/descripción contenga eso
+#                               (es una expresión regular: "^Título" = que empiece así)
+#    excluir = "texto|otro"     descarta entradas que contengan eso
+#    autor_feed = "Nombre"      en "rss": solo artículos firmados por esa persona
+#    duracion_max_min = 25      descarta audios/vídeos más largos (minutos)
+#    duracion_min_min = 8       descarta audios/vídeos más cortos (minutos)
+#    max_por_fuente = 8         tope de entradas de esa fuente (si no, el de [ajustes])
+#    persona = "Nombre Apellido"     en "autor": quién firma (si no, se usa el nombre
+#                                    de la tarjeta hasta el primer «·», «(» o ««»)
+#    alias = ["Otra forma de firmar"]
+#    buscar = ['"Nombre" opinión']   en "autor": búsquedas personalizadas
+#                                    (admite site:periodico.com para un medio concreto)
+#    feeds = ["https://…"]           en "autor": feeds extra donde mirar
+#    comprobar_paywall = true/false  por defecto true en "prensa", false en "audio"
+#    solo_compartida = true          solo sale en la versión compartida (la que ven
+#                                    otras personas por enlace), nunca en tu ventana
+#
+#  Cómo encontrar el feed de un podcast: búscalo en https://podcasts.apple.com,
+#  o pega su nombre en https://castos.com/tools/find-podcast-rss-feed/
+#  Cómo encontrar el ID de un canal de YouTube: abre el canal → «Más información»
+#  → «Compartir canal» → «Copiar ID del canal» (empieza por UC).
+# ─────────────────────────────────────────────────────────────────────────────
+
+[ajustes]
+puerto = 8765
+# Días que se conserva el contenido: pasado ese plazo, desaparece de la página.
+dias_visibles = 7
+# Hora de la actualización automática diaria (silenciosa, sin avisos).
+hora_automatica = "07:00"
+# Máximo de entradas guardadas por fuente (la app enseña 5 y «ver más»).
+max_por_fuente = 12
+# Ocultar los «Shorts» de YouTube.
+excluir_shorts = true
+# Textos que, si aparecen en la página de un artículo, indican muro de pago.
+# (Además se usa la marca estándar isAccessibleForFree que ponen los periódicos.)
+marcadores_paywall = [
+  "contenido exclusivo para suscriptores",
+  "exclusivo para suscriptores",
+  "solo para suscriptores",
+  "sólo para suscriptores",
+  "este contenido es exclusivo",
+  "artículo exclusivo para",
+  "hazte suscriptor para seguir leyendo",
+  "suscríbete para seguir leyendo",
+  "seguir leyendo por 0",
+]
+# Dominios que nunca se mostrarán (agregadores, copias…).
+excluir_dominios = ["msn.com", "news.google.com", "yahoo.com", "flipboard.com"]
+
+[secciones]
+# El orden de aquí es el de las pestañas. Una sección sin fuentes no se muestra
+# (por eso «recomendaciones» no aparece en tu ventana: todas son solo_compartida).
+recomendaciones = "Recomendaciones de edulinchi"
+audio = "Escuchar y ver"
+prensa = "Leer"
+
+
+# ══════════════════  RECOMENDACIONES (solo versión compartida)  ═════════════════
+
+[[fuente]]
+# El feed publica unas 8 piezas al día (deportes, boletines, cortes…): aquí solo entra
+# el programa completo de cada día y las ediciones de fin de semana. Borra «filtro» para verlo todo.
+nombre = "Hora 25 (SER)"
+seccion = "recomendaciones"
+grupo = "Recomendaciones de edulinchi"
+tipo = "podcast"
+url = "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/hora-25/itunestfp"
+web = "https://cadenaser.com/programa/hora_25/"
+filtro = "Programa completo|Fin de Semana"
+solo_compartida = true
+
+[[fuente]]
+# Semanal (suele salir los martes).
+nombre = "Sastre y Maldonado"
+seccion = "recomendaciones"
+grupo = "Recomendaciones de edulinchi"
+tipo = "podcast"
+url = "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/sastre-y-maldonado/itunestfp"
+web = "https://cadenaser.com/podcast/sastre-y-maldonado/"
+solo_compartida = true
+
+
+# ═══════════════════════════  ESCUCHAR Y VER  ════════════════════════════════
+
+# ── Actualidad: noticias cortas ─────────────────────────────────────────────
+[[fuente]]
+nombre = "Hoy en EL PAÍS"
+seccion = "audio"
+grupo = "Actualidad"
+tipo = "podcast"
+url = "https://www.omnycontent.com/d/playlist/26708dff-8243-49e4-a5b6-adb700ec9cae/a7906eb0-d14b-4bc1-a048-ae30009a0e51/3ec1b1fa-5520-4b11-b8f2-ae30009a0e77/podcast.rss"
+web = "https://elpais.com/podcasts/hoy-en-el-pais/"
+
+[[fuente]]
+nombre = "Un tema al día (elDiario.es)"
+seccion = "audio"
+grupo = "Actualidad"
+tipo = "podcast"
+url = "https://www.omnycontent.com/d/playlist/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/161b26db-5f85-42a9-abc8-ada6008a528b/podcast.rss"
+web = "https://www.eldiario.es/podcasts/un-tema-al-dia/"
+
+[[fuente]]
+# Diez minutos diarios de internacional en Radio 5.
+nombre = "Crónica internacional (RNE)"
+seccion = "audio"
+grupo = "Actualidad"
+tipo = "podcast"
+url = "https://api.rtve.es/api/adapter/programas/130031/audios.rss"
+web = "https://www.rtve.es/play/audios/cronica-internacional/"
+
+[[fuente]]
+# Solo las ediciones largas (unos 10 min); los boletines horarios de 2 min se descartan.
+nombre = "Las noticias de Asturias (SER)"
+seccion = "audio"
+grupo = "Actualidad"
+tipo = "podcast"
+url = "https://fapi-top.prisasd.com/podcast/playser/las_noticias_de_asturias/itunestfp/podcast.xml"
+web = "https://cadenaser.com/asturias/"
+duracion_min_min = 6
+
+[[fuente]]
+# Solo sus piezas cortas (entrevistas, la ciencia, la píldora de Tallón…), no el programa entero.
+nombre = "A vivir que son dos días · Javier del Pino"
+seccion = "audio"
+grupo = "Actualidad"
+tipo = "podcast"
+url = "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/a-vivir-que-son-dos-dias/itunestfp"
+web = "https://cadenaser.com/programa/a_vivir_que_son_dos_dias/"
+duracion_max_min = 25
+excluir = "^El Mundo Today"
+
+# ── Historia en formato corto (10-20 min), tono amable ──────────────────────
+[[fuente]]
+nombre = "Curiosidades de la Historia · National Geographic"
+seccion = "audio"
+grupo = "Historia"
+tipo = "podcast"
+url = "https://feeds.ivoox.com/feed_fg_f1715166_filtro_1.xml"
+web = "https://historia.nationalgeographic.com.es/"
+duracion_max_min = 25
+
+[[fuente]]
+# Sección de historia de «Hoy por Hoy» (unos 20 min).
+nombre = "Episodios nacionales (Hoy por Hoy)"
+seccion = "audio"
+grupo = "Historia"
+tipo = "podcast"
+url = "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/hoy-por-hoy/itunestfp"
+web = "https://cadenaser.com/programa/hoy_por_hoy/"
+filtro = "^Episodios nacionales"
+
+[[fuente]]
+nombre = "Estamos en la Historia (ABC)"
+seccion = "audio"
+grupo = "Historia"
+tipo = "podcast"
+url = "https://www.omnycontent.com/d/playlist/7e594858-42ba-4ecb-86d8-ad1a002e5281/5f0b3796-e5b4-4bf4-9997-ae660108cc7a/2d4ae1b5-1174-4021-b777-ae660108cc9b/podcast.rss"
+web = "https://www.abc.es/historia/"
+duracion_max_min = 25
+
+[[fuente]]
+nombre = "Memoria de delfín (RNE)"
+seccion = "audio"
+grupo = "Historia"
+tipo = "podcast"
+url = "https://www.rtve.es/api/programas/90950/audios.rss"
+web = "https://www.rtve.es/play/audios/memoria-de-delfin/"
+duracion_max_min = 25
+
+[[fuente]]
+# El programa largo dura 2 h; aquí solo entran sus piezas cortas (Cronovisor, etc.).
+nombre = "SER Historia · piezas cortas"
+seccion = "audio"
+grupo = "Historia"
+tipo = "podcast"
+url = "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/ser-historia/itunestfp"
+web = "https://cadenaser.com/programa/ser_historia/"
+duracion_max_min = 25
+duracion_min_min = 5
+
+[[fuente]]
+# Una hora por episodio: desactivado por superar el formato corto. Pon true si lo quieres.
+nombre = "Documentos RNE"
+seccion = "audio"
+grupo = "Historia"
+tipo = "podcast"
+url = "https://www.rtve.es/api/programas/1938/audios.rss"
+web = "https://www.rtve.es/play/audios/documentos-rne/"
+activa = false
+
+# ── Cine ────────────────────────────────────────────────────────────────────
+[[fuente]]
+nombre = "Días de Cine (RTVE)"
+seccion = "audio"
+grupo = "Cine"
+tipo = "rss"
+url = "https://www.rtve.es/api/programas/20210/videos.rss"
+web = "https://www.rtve.es/play/videos/dias-de-cine/"
+comprobar_paywall = false
+
+[[fuente]]
+# Seis minutos de crítica y estrenos en Radio 5, una vez por semana.
+nombre = "De cine (Radio 5)"
+seccion = "audio"
+grupo = "Cine"
+tipo = "podcast"
+url = "https://api.rtve.es/api/programas/1920/audios.rss"
+web = "https://www.rtve.es/play/audios/de-cine/"
+
+[[fuente]]
+nombre = "El Cine en la SER"
+seccion = "audio"
+grupo = "Cine"
+tipo = "podcast"
+url = "https://fapi-top.prisasd.com/api/v2/feed-rss/playser/el-cine-en-la-ser/itunestfp"
+web = "https://cadenaser.com/programa/el_cine_en_la_ser/"
+
+[[fuente]]
+nombre = "Alejandro G. Calvo (canal propio)"
+seccion = "audio"
+grupo = "Cine"
+tipo = "youtube"
+canal = "UC5-xVwDjKcp3hYz2WGRADZQ"
+web = "https://www.youtube.com/@Alejandrogcalvo"
+
+[[fuente]]
+# Sus directos y críticas en vídeo salen sobre todo en SensaCine, que él dirige.
+nombre = "Alejandro G. Calvo en SensaCine"
+seccion = "audio"
+grupo = "Cine"
+tipo = "youtube"
+canal = "UCJYVHccXMzmaYeqDglwtRdA"
+filtro = "Alejandro G\\.? ?Calvo|Calvo|directo|en vivo|crítica"
+web = "https://www.youtube.com/@sensacineSPAIN"
+
+[[fuente]]
+nombre = "Todopoderosos"
+seccion = "audio"
+grupo = "Cine"
+tipo = "podcast"
+url = "https://feeds.feedburner.com/todopoderosos"
+web = "https://www.ivoox.com/podcast-todopoderosos_sq_f1189399_1.html"
+
+[[fuente]]
+# El feed de audio de Kinótico bloquea lectores automáticos; usamos su canal de YouTube.
+nombre = "Kinótico"
+seccion = "audio"
+grupo = "Cine"
+tipo = "youtube"
+canal = "UCUTguDBAYQXmo2RgcHz60uA"
+web = "https://kinotico.es/"
+
+# ── Arte y música ───────────────────────────────────────────────────────────
+[[fuente]]
+# Sección de «La Ventana» que cuenta un cuadro cada semana.
+nombre = "La casa azul (La Ventana)"
+seccion = "audio"
+grupo = "Arte y música"
+tipo = "podcast"
+url = "https://fapi-top.prisasd.com/podcast/playser/la_ventana/itunestfp/podcast.xml"
+web = "https://cadenaser.com/programa/la_ventana/"
+filtro = "^La casa azul"
+
+[[fuente]]
+nombre = "Píntalo de negro. El soul y sus historias (Radio 5)"
+seccion = "audio"
+grupo = "Arte y música"
+tipo = "podcast"
+url = "https://api.rtve.es/api/adapter/programas/111390/audios.rss"
+web = "https://www.rtve.es/play/audios/pintalo-de-negro-el-soul-y-sus-historias/"
+
+# ── Humor ───────────────────────────────────────────────────────────────────
+[[fuente]]
+nombre = "Nadie Sabe Nada"
+seccion = "audio"
+grupo = "Humor"
+tipo = "podcast"
+url = "https://fapi-top.prisasd.com/podcast/playser/nadie_sabe_nada/itunestfp/podcast.xml"
+web = "https://cadenaser.com/programa/nadie_sabe_nada/"
+
+
+# ══════════════════════════════════  LEER  ═══════════════════════════════════
+# Todo lo de esta sección pasa por el filtro de muro de pago: si el periódico
+# marca el artículo como de pago o no se puede abrir, no se muestra.
+
+# ── Columnas ────────────────────────────────────────────────────────────────
+[[fuente]]
+# Su columna de EL PAÍS a veces es de pago y se filtrará; sí entran sus piezas abiertas.
+nombre = "Manuel Jabois"
+seccion = "prensa"
+grupo = "Columnas"
+tipo = "autor"
+alias = ["Manuel Jabois Sueiro"]
+buscar = ['"Manuel Jabois"', '"Manuel Jabois" site:cadenaser.com', '"Manuel Jabois" site:elpais.com']
+web = "https://elpais.com/autor/manuel-jabois-sueiro/"
+
+[[fuente]]
+# Su columna sale en los diarios de Prensa Ibérica (El Periódico, Faro de Vigo…)
+# y su «Píldora» en la SER. Si un diario la cierra y otro no, se enlaza la gratuita.
+nombre = "Juan Tallón"
+seccion = "prensa"
+grupo = "Columnas"
+tipo = "autor"
+alias = ["Juan Tallón Salgado"]
+buscar = ['"Juan Tallón"', '"Juan Tallón" site:cadenaser.com', '"Juan Tallón" site:elperiodico.com',
+          '"Juan Tallón" site:farodevigo.es', '"Juan Tallón" site:elperiodicodearagon.com',
+          '"Juan Tallón" site:laopinioncoruna.es']
+web = "https://www.elperiodico.com/es/autores/juan-tallon.html"
+
+[[fuente]]
+# Más o menos la mitad de sus columnas y tribunas están en abierto.
+nombre = "EL PAÍS · Opinión"
+seccion = "prensa"
+grupo = "Columnas"
+tipo = "rss"
+url = "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/opinion/portada"
+web = "https://elpais.com/opinion/"
+max_por_fuente = 10
+
+[[fuente]]
+nombre = "Zenda · columnas y entrevistas"
+seccion = "prensa"
+grupo = "Columnas"
+tipo = "rss"
+url = "https://www.zendalibros.com/feed/"
+web = "https://www.zendalibros.com/"
+max_por_fuente = 8
+
+[[fuente]]
+nombre = "Enrique Ballester"
+seccion = "prensa"
+grupo = "Columnas"
+tipo = "autor"
+buscar = ['"Enrique Ballester"', '"Enrique Ballester" site:elperiodico.com',
+          '"Enrique Ballester" site:elperiodicomediterraneo.com']
+web = "https://www.elperiodico.com/es/autores/enrique-ballester.html"
+
+[[fuente]]
+nombre = "Edu Galán (Zenda)"
+seccion = "prensa"
+grupo = "Columnas"
+tipo = "rss"
+url = "https://www.zendalibros.com/author/edugalan/feed/"
+web = "https://www.zendalibros.com/author/edugalan/"
+
+[[fuente]]
+nombre = "Marta D. Riezu · «Radicales libres» (ELLE)"
+seccion = "prensa"
+grupo = "Columnas"
+tipo = "autor"
+buscar = ['"Marta D. Riezu" site:elle.com', '"Riezu" site:elle.com', '"Marta D. Riezu"']
+web = "https://www.elle.com/es/"
+
+[[fuente]]
+# Escribe en elDiario.es (de pago), Ara, la SER y La Voz del Sur.
+nombre = "Enric González"
+seccion = "prensa"
+grupo = "Columnas"
+tipo = "autor"
+buscar = ['"Enric González"', '"Enric González" site:cadenaser.com', '"Enric González" site:ara.cat',
+          '"Enric González" site:lavozdelsur.es']
+feeds = ["https://www.eldiario.es/rss/autores/enric-gonzalez/"]
+web = "https://www.eldiario.es/autores/enric-gonzalez/"
+
+# ── Historia y divulgación ──────────────────────────────────────────────────
+[[fuente]]
+nombre = "Historia y Vida · Historia contemporánea"
+seccion = "prensa"
+grupo = "Historia"
+tipo = "rss"
+url = "https://www.lavanguardia.com/rss/historiayvida/historia-contemporanea.xml"
+web = "https://www.lavanguardia.com/historiayvida/historia-contemporanea"
+
+[[fuente]]
+nombre = "Muy Historia"
+seccion = "prensa"
+grupo = "Historia"
+tipo = "rss"
+url = "https://www.muyinteresante.com/historia/feed/"
+web = "https://www.muyinteresante.com/historia/"
+max_por_fuente = 8
+
+[[fuente]]
+# Historiador (Univ. de Zaragoza). Publica tribunas en distintos medios.
+nombre = "Julián Casanova (historiador)"
+seccion = "prensa"
+grupo = "Historia"
+tipo = "autor"
+buscar = ['"Julián Casanova"', '"Julián Casanova" historia']
+# Sin «web»: el enlace «Ir a la fuente» abre una búsqueda de noticias con su nombre.
+
+[[fuente]]
+# Historiador, firma habitual de divulgación en «Historia y Vida» (La Vanguardia), en abierto.
+nombre = "Francisco Martínez Hoyos (historiador)"
+seccion = "prensa"
+grupo = "Historia"
+tipo = "autor"
+buscar = ['"Francisco Martínez Hoyos"', '"Martínez Hoyos" site:lavanguardia.com']
+feeds = ["https://www.lavanguardia.com/rss/historiayvida.xml"]
+web = "https://www.lavanguardia.com/historiayvida"
+
+[[fuente]]
+# Artículos breves escritos por profesores e investigadores, siempre en abierto.
+nombre = "The Conversation"
+seccion = "prensa"
+grupo = "Historia"
+tipo = "rss"
+url = "https://theconversation.com/es/articles.atom"
+web = "https://theconversation.com/es"
+max_por_fuente = 8
+
+# ── Cultura, cine y arte ────────────────────────────────────────────────────
+[[fuente]]
+nombre = "Jot Down · Cultura"
+seccion = "prensa"
+grupo = "Cultura"
+tipo = "rss"
+url = "https://www.jotdown.es/feed/"
+web = "https://www.jotdown.es/"
+
+[[fuente]]
+nombre = "Yorokobu · creatividad y diseño"
+seccion = "prensa"
+grupo = "Arte y música"
+tipo = "rss"
+url = "https://www.yorokobu.es/feed/"
+web = "https://www.yorokobu.es/"
+
+[[fuente]]
+nombre = "20minutos · Cultura"
+seccion = "prensa"
+grupo = "Cultura"
+tipo = "rss"
+url = "https://www.20minutos.es/rss/cultura/"
+web = "https://www.20minutos.es/cultura/"
+max_por_fuente = 8
+
+# ── Desactivadas: el filtro las bloquea por completo ────────────────────────
+# El Comercio y elDiario.es marcan hoy todos sus artículos como de pago (0 de 24
+# en abierto), así que solo gastaban tiempo y enseñaban tarjetas vacías.
+# Las noticias de Asturias llegan ahora en audio (SER). Pon true para recuperarlas.
+[[fuente]]
+nombre = "El Comercio · Portada"
+seccion = "prensa"
+grupo = "Actualidad"
+tipo = "rss"
+url = "https://www.elcomercio.es/rss/2.0/portada"
+web = "https://www.elcomercio.es/"
+activa = false
+
+[[fuente]]
+nombre = "El Comercio · Culturas"
+seccion = "prensa"
+grupo = "Cultura"
+tipo = "rss"
+url = "https://www.elcomercio.es/rss/2.0/?section=culturas"
+web = "https://www.elcomercio.es/culturas/"
+activa = false
+
+[[fuente]]
+nombre = "elDiario.es · Cultura"
+seccion = "prensa"
+grupo = "Cultura"
+tipo = "rss"
+url = "https://www.eldiario.es/rss/cultura/"
+web = "https://www.eldiario.es/cultura/"
+activa = false
