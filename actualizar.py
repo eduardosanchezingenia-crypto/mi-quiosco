@@ -14,6 +14,7 @@ import json
 import re
 import sys
 import threading
+import time
 import tomllib
 import unicodedata
 import urllib.error
@@ -63,7 +64,11 @@ def descargar(url: str, limite: int = 3_000_000, timeout: int = 20, intentos: in
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read(limite)
-        except urllib.error.HTTPError:
+        except urllib.error.HTTPError as e:
+            # «Demasiadas peticiones» o fallo temporal del servidor: esperar y reintentar.
+            if e.code in (429, 500, 502, 503, 504) and i < intentos - 1:
+                time.sleep(3 + 4 * i)
+                continue
             raise  # 403/404… no mejora reintentando
         except Exception:  # noqa: BLE001 — cortes de red puntuales
             if i == intentos - 1:
@@ -402,6 +407,8 @@ def procesar_fuente(f: dict, ajustes: dict, desde: datetime, hasta: datetime, ca
                 clave = normalizar(re.sub(r"^opini[oó]n\s*\|\s*|, por [A-ZÁÉÍÓÚ].*$", "", c["titulo"])).strip()
                 if comprobar and not a["libre"]:
                     salida["descartados_pago"] += 1
+                    motivos = salida.setdefault("motivos_descarte", {})
+                    motivos[a["motivo"]] = motivos.get(a["motivo"], 0) + 1
                     continue
                 if clave in titulos_vistos:
                     continue  # misma columna publicada en otro periódico
