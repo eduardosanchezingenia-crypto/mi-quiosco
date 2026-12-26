@@ -1,0 +1,1840 @@
+{
+ "actualizado": "2026-12-26T12:40:07+01:00",
+ "modo": "automática",
+ "dias_visibles": 7,
+ "desde": "2026-12-19T12:39+01:00",
+ "hasta": "2026-12-26T12:40+01:00",
+ "ultima_automatica": "2026-12-26T12:40:07+01:00",
+ "compartida": true,
+ "secciones": [
+  {
+   "id": "recomendaciones",
+   "titulo": "Recomendaciones de edulinchi",
+   "grupos": [
+    {
+     "titulo": "Recomendaciones de edulinchi",
+     "fuentes": [
+      {
+       "nombre": "Hora 25 (SER)",
+       "tipo": "podcast",
+       "web": "https://cadenaser.com/programa/hora_25/",
+       "items": [
+        {
+         "titulo": "Hora 25 (23/12/2026) - Programa completo",
+         "url": "https://prisa-es.mc.tritondigital.com/HORA_25_CADENASER_320_P/media/playser/audio/202612/24/5273117.mp3?dest=hora_25",
+         "fecha": "2026-12-24T00:24+01:00",
+         "resumen": "Programa completo de Hora 25 del miércoles, 23 de diciembre de 2026",
+         "audio": "https://prisa-es.mc.tritondigital.com/HORA_25_CADENASER_320_P/media/playser/audio/202612/24/5273117.mp3?dest=hora_25",
+         "duracion": "2 h 14 min",
+         "duracion_s": 8058,
+         "imagen": "https://recursosweb.prisaradio.com/fotos/original/010006508476.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Hora 25 (22/12/2026) - Programa completo - Especial Navidad",
+         "url": "https://prisa-es.mc.tritondigital.com/HORA_25_CADENASER_320_P/media/playser/audio/202612/23/5271235.mp3?dest=hora_25",
+         "fecha": "2026-12-23T04:24+01:00",
+         "resumen": "Programa completo, especial de Navidad, de Hora 25 del martes, 22 de diciembre de 2026.",
+         "audio": "https://prisa-es.mc.tritondigital.com/HORA_25_CADENASER_320_P/media/playser/audio/202612/23/5271235.mp3?dest=hora_25",
+         "duracion": "2 h 14 min",
+         "duracion_s": 8057,
+         "imagen": "https://recursosweb.prisaradio.com/fotos/original/010006508476.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Hora 25 (21/12/2026) - Programa completo",
+         "url": "https://prisa-es.mc.tritondigital.com/HORA_25_CADENASER_320_P/media/playser/audio/202612/21/5269253.mp3?dest=hora_25",
+         "fecha": "2026-12-22T00:07+01:00",
+         "resumen": "Programa completo de Hora 25 del lunes, 21 de diciembre de 2026.",
+         "audio": "https://prisa-es.mc.tritondigital.com/HORA_25_CADENASER_320_P/media/playser/audio/202612/21/5269253.mp3?dest=hora_25",
+         "duracion": "2 h 14 min",
+         "duracion_s": 8045,
+         "imagen": "https://recursosweb.prisaradio.com/fotos/original/010006508476.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Hora 25 Deportes | El año termina en San Mamés",
+         "url": "https://prisa-es.mc.tritondigital.com/HORA_25_SEC_HORA_25_DEPORTES_SER_PODCAST_1480_P/media/playser/audio/202612/21/5268996.mp3?dest=hora_25",
+         "fecha": "2026-12-21T21:18+01:00",
+         "resumen": "El deporte del lunes con Jesús Gallego: el último partido de La Liga del año, el resumen del fin de semana, las quejas de Levante y Mallorca, los horarios de la Copa del Rey, el Manchester United es colista de la Premier, la jornada de…",
+         "audio": "https://prisa-es.mc.tritondigital.com/HORA_25_SEC_HORA_25_DEPORTES_SER_PODCAST_1480_P/media/playser/audio/202612/21/5268996.mp3?dest=hora_25",
+         "duracion": "26 min",
+         "duracion_s": 1575,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/202612/21/1797875642693_1797876984_square_img.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Hora 25 Fin de Semana (20/12/2026)",
+         "url": "https://prisa-es.mc.tritondigital.com/HORA_25_CADENASER_320_P/media/playser/audio/202612/20/1797806042_7497.mp3?dest=hora_25",
+         "fecha": "2026-12-20T22:59+01:00",
+         "resumen": "Los servicios informativos de la SER seguimos contándoles las noticias, con el máximo rigor y frescura posibles. Queremos SER los primeros en contarles lo que pasa y hacerlo de la forma más amena posible.",
+         "audio": "https://prisa-es.mc.tritondigital.com/HORA_25_CADENASER_320_P/media/playser/audio/202612/20/1797806042_7497.mp3?dest=hora_25",
+         "duracion": "28 min",
+         "duracion_s": 1663,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20269/28/1790584920825_508.png",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"filtro\": \"Programa completo|Fin de Semana\", \"seccion\": \"recomendaciones\", \"tipo\": \"podcast\", \"url\": \"https://fapi-top.prisasd.com/api/v2/feed-rss/playser/hora-25/itunestfp\"}"
+      },
+      {
+       "nombre": "Sastre y Maldonado",
+       "tipo": "podcast",
+       "web": "https://cadenaser.com/podcast/sastre-y-maldonado/",
+       "items": [
+        {
+         "titulo": "En la radio 4x16",
+         "url": "https://prisa-es.mc.tritondigital.com/SASTRE_Y_MALDONADO_SER_PODCAST_3731_P/media/playser/audio/202612/23/5272730.mp3?dest=sastre_y_maldonado",
+         "fecha": "2026-12-23T17:50+01:00",
+         "resumen": "Este episodio de Sastre y Maldonado es el resultado del cruce entre el podcast y Hora 25. O sea: una vuelta a los orígenes del podcast, que nació como una sección veraniega en la radio. En este episodio -que forma parte del especial que…",
+         "audio": "https://prisa-es.mc.tritondigital.com/SASTRE_Y_MALDONADO_SER_PODCAST_3731_P/media/playser/audio/202612/23/5272730.mp3?dest=sastre_y_maldonado",
+         "duracion": "26 min",
+         "duracion_s": 1568,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/202612/23/1798039802890_1798042849_square_img.png",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"recomendaciones\", \"tipo\": \"podcast\", \"url\": \"https://fapi-top.prisasd.com/api/v2/feed-rss/playser/sastre-y-maldonado/itunestfp\"}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "audio",
+   "titulo": "Escuchar y ver",
+   "grupos": [
+    {
+     "titulo": "Actualidad",
+     "fuentes": [
+      {
+       "nombre": "Hoy en EL PAÍS",
+       "tipo": "podcast",
+       "web": "https://elpais.com/podcasts/hoy-en-el-pais/",
+       "items": [
+        {
+         "titulo": "‘Puedes verlo todo’: ¿Y si Nathan Fielder nos está engañando?",
+         "url": "https://omny.fm/shows/las-noticias-de-el-pa-s/puedes-verlo-todo-y-si-nathan-fielder-nos-est-enga-ando",
+         "fecha": "2026-12-24T05:30+01:00",
+         "resumen": "Elizabeth Holmes prometió revolucionar los análisis de sangre con apenas una gota y acabó condenada por fraude. Pero su historia no termina con la sentencia. ¿Por qué nos fascinan tanto quienes construyen vidas ficticias y consiguen que…",
+         "audio": "https://traffic.omny.fm/d/clips/26708dff-8243-49e4-a5b6-adb700ec9cae/a7906eb0-d14b-4bc1-a048-ae30009a0e51/a85f982f-ccac-4a02-b07b-b52800f28981/audio.mp3?utm_source=Podcast&in_playlist=3ec1b1fa-5520-4b11-b8f2-ae30009a0e77",
+         "duracion": "39 min",
+         "duracion_s": 2314,
+         "imagen": "https://www.omnycontent.com/d/clips/26708dff-8243-49e4-a5b6-adb700ec9cae/a7906eb0-d14b-4bc1-a048-ae30009a0e51/a85f982f-ccac-4a02-b07b-b52800f28981/image.jpg?t=1797950846&size=Large",
+         "medio": ""
+        },
+        {
+         "titulo": "Navidades en manos del ICE",
+         "url": "https://omny.fm/shows/las-noticias-de-el-pa-s/navidades-en-manos-del-ice",
+         "fecha": "2026-12-23T05:30+01:00",
+         "resumen": "En este episodio de Hoy en EL PAÍS, Ana Fuentes conversa con migrantes detenidos y deportados y con sus familiares para conocer cómo afrontan estas fiestas sin saber cuándo volverán a estar juntos. Carla Gloria Colomé, periodista de EL…",
+         "audio": "https://traffic.omny.fm/d/clips/26708dff-8243-49e4-a5b6-adb700ec9cae/a7906eb0-d14b-4bc1-a048-ae30009a0e51/6b316f2e-d8bc-419d-b407-b5280109685d/audio.mp3?utm_source=Podcast&in_playlist=3ec1b1fa-5520-4b11-b8f2-ae30009a0e77",
+         "duracion": "20 min",
+         "duracion_s": 1223,
+         "imagen": "https://www.omnycontent.com/d/clips/26708dff-8243-49e4-a5b6-adb700ec9cae/a7906eb0-d14b-4bc1-a048-ae30009a0e51/6b316f2e-d8bc-419d-b407-b5280109685d/image.jpg?t=1797970161&size=Large",
+         "medio": ""
+        },
+        {
+         "titulo": "Lo que hay detrás del indulto al ex fiscal general",
+         "url": "https://omny.fm/shows/las-noticias-de-el-pa-s/lo-que-hay-detr-s-del-indulto-al-ex-fiscal-general",
+         "fecha": "2026-12-22T05:30+01:00",
+         "resumen": "El gobierno ha aprobado el real decreto que indulta parcialmente a Álvaro García Ortiz, ex fiscal general del Estado, y reduce a un mes la pena que le quedaba por cumplir. Fue condenado por filtrar a la prensa un correo vinculado a…",
+         "audio": "https://traffic.omny.fm/d/clips/26708dff-8243-49e4-a5b6-adb700ec9cae/a7906eb0-d14b-4bc1-a048-ae30009a0e51/baed837c-98de-4921-a935-b527011b8015/audio.mp3?utm_source=Podcast&in_playlist=3ec1b1fa-5520-4b11-b8f2-ae30009a0e77",
+         "duracion": "17 min",
+         "duracion_s": 1037,
+         "imagen": "https://www.omnycontent.com/d/clips/26708dff-8243-49e4-a5b6-adb700ec9cae/a7906eb0-d14b-4bc1-a048-ae30009a0e51/baed837c-98de-4921-a935-b527011b8015/image.jpg?t=1797874300&size=Large",
+         "medio": ""
+        },
+        {
+         "titulo": "¿Es España la meca del narcotráfico en Europa?",
+         "url": "https://omny.fm/shows/las-noticias-de-el-pa-s/es-espa-a-la-meca-del-narcotr-fico-en-europa",
+         "fecha": "2026-12-21T05:30+01:00",
+         "resumen": "En este episodio de Hoy en EL PAÍS, Ana Fuentes conversa con Nacho Carretero, compañero de la redacción y autor de Fariña , y Óscar López-Fonseca, especializado en Interior y Tribunales, sobre la dimensión que ha adquirido el negocio del…",
+         "audio": "https://traffic.omny.fm/d/clips/26708dff-8243-49e4-a5b6-adb700ec9cae/a7906eb0-d14b-4bc1-a048-ae30009a0e51/dcf5e523-caa2-4e13-a06f-b523010dcb0b/audio.mp3?utm_source=Podcast&in_playlist=3ec1b1fa-5520-4b11-b8f2-ae30009a0e77",
+         "duracion": "19 min",
+         "duracion_s": 1151,
+         "imagen": "https://www.omnycontent.com/d/clips/26708dff-8243-49e4-a5b6-adb700ec9cae/a7906eb0-d14b-4bc1-a048-ae30009a0e51/dcf5e523-caa2-4e13-a06f-b523010dcb0b/image.jpg?t=1797524592&size=Large",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://www.omnycontent.com/d/playlist/26708dff-8243-49e4-a5b6-adb700ec9cae/a7906eb0-d14b-4bc1-a048-ae30009a0e51/3ec1b1fa-5520-4b11-b8f2-ae30009a0e77/podcast.rss\"}"
+      },
+      {
+       "nombre": "Un tema al día (elDiario.es)",
+       "tipo": "podcast",
+       "web": "https://www.eldiario.es/podcasts/un-tema-al-dia/",
+       "items": [
+        {
+         "titulo": "Make Harry Potter Great Again: la era del fan reaccionario",
+         "url": "https://traffic.omny.fm/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/1fbc07f4-a1df-4630-b972-b52901231deb/audio.mp3?utm_source=Podcast&in_playlist=161b26db-5f85-42a9-abc8-ada6008a528b",
+         "fecha": "2026-12-24T06:00+01:00",
+         "resumen": "En la nueva adaptación de Harry Potter que se estrena mañana , en la serie, uno de los personajes más importantes, el del profesor Snape, está interpretado por el actor Papa Essideu. Este actor es negro, y su personaje está descrito en…",
+         "audio": "https://traffic.omny.fm/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/1fbc07f4-a1df-4630-b972-b52901231deb/audio.mp3?utm_source=Podcast&in_playlist=161b26db-5f85-42a9-abc8-ada6008a528b",
+         "duracion": "18 min",
+         "duracion_s": 1090,
+         "imagen": "https://www.omnycontent.com/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/1fbc07f4-a1df-4630-b972-b52901231deb/image.jpg?t=1798047685&size=Large",
+         "medio": ""
+        },
+        {
+         "titulo": "PP y Vox negocian Gobierno: lo que sabemos (y lo que no)",
+         "url": "https://traffic.omny.fm/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/eed67781-014d-4f9c-b6d3-b528013046be/audio.mp3?utm_source=Podcast&in_playlist=161b26db-5f85-42a9-abc8-ada6008a528b",
+         "fecha": "2026-12-23T05:55+01:00",
+         "resumen": "Hoy arranca formalmente la nueva legislatura política en España con la nueva mayoría abrumadora de la derecha y la ultraderecha. El nombramiento de Cayetana Álvarez de Toledo como presidenta del Congreso y la renovación de Pedro Rollán en…",
+         "audio": "https://traffic.omny.fm/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/eed67781-014d-4f9c-b6d3-b528013046be/audio.mp3?utm_source=Podcast&in_playlist=161b26db-5f85-42a9-abc8-ada6008a528b",
+         "duracion": "18 min",
+         "duracion_s": 1087,
+         "imagen": "https://www.omnycontent.com/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/eed67781-014d-4f9c-b6d3-b528013046be/image.jpg?t=1797964158&size=Large",
+         "medio": ""
+        },
+        {
+         "titulo": "El indulto: Ayuso vs. el fiscal general (y IV)",
+         "url": "https://traffic.omny.fm/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/0b0404b9-f46c-4556-8706-b527010ea9a3/audio.mp3?utm_source=Podcast&in_playlist=161b26db-5f85-42a9-abc8-ada6008a528b",
+         "fecha": "2026-12-22T06:00+01:00",
+         "resumen": "El Gobierno ha indultado a Álvaro García Ortiz. Fue fiscal general del Estado hasta que una condena del Tribunal Supremo forzó su dimisión y acabó con su carrera. Aquella sentencia dijo que Álvaro García Ortiz era culpable, pero en 233…",
+         "audio": "https://traffic.omny.fm/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/0b0404b9-f46c-4556-8706-b527010ea9a3/audio.mp3?utm_source=Podcast&in_playlist=161b26db-5f85-42a9-abc8-ada6008a528b",
+         "duracion": "17 min",
+         "duracion_s": 1013,
+         "imagen": "https://www.omnycontent.com/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/0b0404b9-f46c-4556-8706-b527010ea9a3/image.jpg?t=1797870411&size=Large",
+         "medio": ""
+        },
+        {
+         "titulo": "Los pecados capitales de Nvidia: una historia de espías, sexo y poder",
+         "url": "https://traffic.omny.fm/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/fe5c9867-f652-4c84-badc-b524012d871b/audio.mp3?utm_source=Podcast&in_playlist=161b26db-5f85-42a9-abc8-ada6008a528b",
+         "fecha": "2026-12-21T05:55+01:00",
+         "resumen": "Del pequeño grupo de grandes magnates de la tecnología nos quedaba por conocer el nombre y la historia del fundador de la empresa que es estratégica para todos ellos: Jensen Huang y su compañía, Nvidia, dedicada a fabricar los chips con…",
+         "audio": "https://traffic.omny.fm/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/fe5c9867-f652-4c84-badc-b524012d871b/audio.mp3?utm_source=Podcast&in_playlist=161b26db-5f85-42a9-abc8-ada6008a528b",
+         "duracion": "18 min",
+         "duracion_s": 1108,
+         "imagen": "https://www.omnycontent.com/d/clips/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/fe5c9867-f652-4c84-badc-b524012d871b/image.jpg?t=1797617959&size=Large",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://www.omnycontent.com/d/playlist/554539c9-b3b2-431a-9f3a-ada4006d04a0/fdb7ac24-1c3a-4a0d-b03b-ada400b2e7a1/161b26db-5f85-42a9-abc8-ada6008a528b/podcast.rss\"}"
+      },
+      {
+       "nombre": "Crónica internacional (RNE)",
+       "tipo": "podcast",
+       "web": "https://www.rtve.es/play/audios/cronica-internacional/",
+       "items": [
+        {
+         "titulo": "Crónica internacional - Belén, en la Cisjordania ocupada, vive hoy su jornada más festiva del año entre denuncias por las consecuencias de la ocupación israelí",
+         "url": "https://www.rtve.es/play/audios/cronica-internacional/cronica-internacional-belen-cisjordania-ocupada-vive-hoy-su-jornada-mas-festiva-del-ano-entre-denuncias-consecuencias-ocupacion-israeli/17373418/",
+         "fecha": "2026-12-24T11:21+01:00",
+         "resumen": "Ha entrado en vigor la primera de las tres treguas navideñas acordadas por Rusia y Ucrania con mediación estadounidense. Por primera vez en sus 80 años de historia, la ONU tendrá a una mujer al frente de la Secretaría General, tras…",
+         "audio": "https://ztnr.rtve.es/ztnr/17373418.mp3",
+         "duracion": "8 min",
+         "duracion_s": 485,
+         "imagen": "https://img.rtve.es/imagenes/cronica-internacional-belen-cisjordania-ocupada-vive-hoy-su-jornada-mas-festiva-del-ano-entre-denuncias-consecuencias-ocupacion-israeli/01798107665297.jpg",
+         "medio": ""
+        },
+        {
+         "titulo": "Crónica internacional - El Consejo de Seguridad la ONU recomienda a Catherine Pollard para asumir provisionalmente la dirección de la organización",
+         "url": "https://www.rtve.es/play/audios/cronica-internacional/cronica-internacional-consejo-seguridad-onu-recomienda-catherine-pollard-para-asumir-provisionalmente-direccion-organizacion/17370379/",
+         "fecha": "2026-12-22T11:15+01:00",
+         "resumen": "La decisión llega tras el bloqueo de las negociaciones para elegir al sucesor de António Guterres. Pollard, diplomática guyanesa con casi cuatro décadas de experiencia en la ONU, podría convertirse en la primera mujer al frente de la…",
+         "audio": "https://ztnr.rtve.es/ztnr/17370379.mp3",
+         "duracion": "6 min",
+         "duracion_s": 384,
+         "imagen": "https://img.rtve.es/imagenes/cronica-internacional-consejo-seguridad-onu-recomienda-catherine-pollard-para-asumir-provisionalmente-direccion-organizacion/01797934512810.jpg",
+         "medio": ""
+        },
+        {
+         "titulo": "Crónica internacional - Israel vive una escalada de la tensión política en las calles",
+         "url": "https://www.rtve.es/play/audios/cronica-internacional/cronica-internacional-israel-vive-escalada-tension-politica-calles/17368628/",
+         "fecha": "2026-12-21T10:19+01:00",
+         "resumen": "Miles de simpatizantes de la derecha y la extrema derecha se han manifestado en las últimas horas contra el gobierno de Eisenkot, al que consideran ilegítimo por contar con el respaldo parlamentario de formaciones árabes. Miles de…",
+         "audio": "https://ztnr.rtve.es/ztnr/17368628.mp3",
+         "duracion": "10 min",
+         "duracion_s": 607,
+         "imagen": "https://img.rtve.es/imagenes/cronica-internacional-israel-vive-escalada-tension-politica-calles/01797844752826.jpg",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://api.rtve.es/api/adapter/programas/130031/audios.rss\"}"
+      },
+      {
+       "nombre": "Las noticias de Asturias (SER)",
+       "tipo": "podcast",
+       "web": "https://cadenaser.com/asturias/",
+       "items": [
+        {
+         "titulo": "Las noticias de Asturias, 08:50 (26/12/2026)",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/26/1798272860_1906.mp3?dest=las_noticias_de_asturias",
+         "fecha": "2026-12-26T08:50+01:00",
+         "resumen": "Toda la información de Asturias del 26 de diciembre de 2026 a las ocho de la mañana.",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/26/1798272860_1906.mp3?dest=las_noticias_de_asturias",
+         "duracion": "10 min",
+         "duracion_s": 591,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20249/26/1727341976615_661.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Las noticias de Asturias, 06:49 (24/12/2026)",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/24/1798092851_1979.mp3?dest=las_noticias_de_asturias",
+         "fecha": "2026-12-24T06:49+01:00",
+         "resumen": "Toda la información de Asturias del 24 de diciembre de 2026 a las seis de la mañana.",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/24/1798092851_1979.mp3?dest=las_noticias_de_asturias",
+         "duracion": "10 min",
+         "duracion_s": 608,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20249/26/1727341976615_661.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Las noticias de Asturias, 07:50 (23/12/2026)",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/23/1798009813_2854.mp3?dest=las_noticias_de_asturias",
+         "fecha": "2026-12-23T07:50+01:00",
+         "resumen": "Toda la información de Asturias del 23 de diciembre de 2026 a las siete de la mañana.",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/23/1798009813_2854.mp3?dest=las_noticias_de_asturias",
+         "duracion": "10 min",
+         "duracion_s": 588,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20249/26/1727341976615_661.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Las noticias de Asturias, 06:50 (23/12/2026)",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/23/1798006211_4582.mp3?dest=las_noticias_de_asturias",
+         "fecha": "2026-12-23T06:50+01:00",
+         "resumen": "Toda la información de Asturias del 23 de diciembre de 2026 a las seis de la mañana.",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/23/1798006211_4582.mp3?dest=las_noticias_de_asturias",
+         "duracion": "10 min",
+         "duracion_s": 596,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20249/26/1727341976615_661.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Las noticias de Asturias, 07:50 (22/12/2026)",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/22/1797923705_1362.mp3?dest=las_noticias_de_asturias",
+         "fecha": "2026-12-22T07:50+01:00",
+         "resumen": "Toda la información de Asturias del 22 de diciembre de 2026 a las siete de la mañana.",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/22/1797923705_1362.mp3?dest=las_noticias_de_asturias",
+         "duracion": "10 min",
+         "duracion_s": 600,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20249/26/1727341976615_661.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Las noticias de Asturias, 06:50 (22/12/2026)",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/22/1797920119_5538.mp3?dest=las_noticias_de_asturias",
+         "fecha": "2026-12-22T06:50+01:00",
+         "resumen": "Toda la información de Asturias del 22 de diciembre de 2026 a las seis de la mañana.",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/22/1797920119_5538.mp3?dest=las_noticias_de_asturias",
+         "duracion": "10 min",
+         "duracion_s": 596,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20249/26/1727341976615_661.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Las noticias de Asturias, 07:50 (21/12/2026)",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/21/1797837234_4682.mp3?dest=las_noticias_de_asturias",
+         "fecha": "2026-12-21T07:50+01:00",
+         "resumen": "Toda la información de Asturias del 21 de diciembre de 2026 a las siete de la mañana.",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/21/1797837234_4682.mp3?dest=las_noticias_de_asturias",
+         "duracion": "10 min",
+         "duracion_s": 600,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20249/26/1727341976615_661.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Las noticias de Asturias, 06:49 (21/12/2026)",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/21/1797833596_5703.mp3?dest=las_noticias_de_asturias",
+         "fecha": "2026-12-21T06:49+01:00",
+         "resumen": "Toda la información de Asturias del 21 de diciembre de 2026 a las seis de la mañana.",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/21/1797833596_5703.mp3?dest=las_noticias_de_asturias",
+         "duracion": "10 min",
+         "duracion_s": 606,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20249/26/1727341976615_661.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Las noticias de Asturias, 08:50 (20/12/2026)",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/20/1797754297_4226.mp3?dest=las_noticias_de_asturias",
+         "fecha": "2026-12-20T08:50+01:00",
+         "resumen": "Toda la información de Asturias del 20 de diciembre de 2026 a las ocho de la mañana.",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_GIJON_LAS_NOTICIAS_DE_ASTURIAS_CADENASER_1161_P/media/playser/audio/202612/20/1797754297_4226.mp3?dest=las_noticias_de_asturias",
+         "duracion": "10 min",
+         "duracion_s": 599,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20249/26/1727341976615_661.png",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"duracion_min_min\": 6, \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://fapi-top.prisasd.com/podcast/playser/las_noticias_de_asturias/itunestfp/podcast.xml\"}"
+      },
+      {
+       "nombre": "A vivir que son dos días · Javier del Pino",
+       "tipo": "podcast",
+       "web": "https://cadenaser.com/programa/a_vivir_que_son_dos_dias/",
+       "items": [
+        {
+         "titulo": "Las promo sketches de Santa Penya | Regalos de navidad",
+         "url": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_LAS_PROMO_SKETCHES_DE_SANTA_PENYA_SER_PODCAST_4223_P/media/playser/audio/202612/26/5275350.mp3?dest=a_vivir_que_son_dos_dias",
+         "fecha": "2026-12-26T09:00+01:00",
+         "resumen": "Santa Penya elabora pequeños sketches sobre la actualidad política que nos invade cada día.",
+         "audio": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_LAS_PROMO_SKETCHES_DE_SANTA_PENYA_SER_PODCAST_4223_P/media/playser/audio/202612/26/5275350.mp3?dest=a_vivir_que_son_dos_dias",
+         "duracion": "2 min",
+         "duracion_s": 94,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20262/05/1770282078_square_image.png",
+         "medio": ""
+        },
+        {
+         "titulo": "45 RPM | Las mujeres en la Filarmónica de Viena",
+         "url": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_45RPM_SER_PODCAST_1552_P/media/playser/audio/202612/26/5275305.mp3?dest=a_vivir_que_son_dos_dias",
+         "fecha": "2026-12-26T08:30+01:00",
+         "resumen": "¿Cuánto tardó una mujer en sentarse a tocar en el concierto de Año Nuevo? ¿Y en subirse al podio a dirigir? ¿Cuándo fue la primera vez que el nombre de una mujer apareció en el programa como compositora? Estas son algunas de las preguntas…",
+         "audio": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_45RPM_SER_PODCAST_1552_P/media/playser/audio/202612/26/5275305.mp3?dest=a_vivir_que_son_dos_dias",
+         "duracion": "20 min",
+         "duracion_s": 1178,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20213/19/1616144270_square_image.png",
+         "medio": ""
+        },
+        {
+         "titulo": "La píldora de Andújar | Tierra de gigantes",
+         "url": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_UNIVERSO_ANDUJAR_SER_PODCAST_1553_P/media/playser/audio/202612/26/5275300.mp3?dest=a_vivir_que_son_dos_dias",
+         "fecha": "2026-12-26T08:25+01:00",
+         "resumen": "Antiguamente, cuando el hombre de ojos azules llegó a la luna y daban en la tele Tierra de gigantes, una serie de ciencia ficción, también emitían un programa de sobremesa que se llamaba Café, copa y bulo.",
+         "audio": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_UNIVERSO_ANDUJAR_SER_PODCAST_1553_P/media/playser/audio/202612/26/5275300.mp3?dest=a_vivir_que_son_dos_dias",
+         "duracion": "3 min",
+         "duracion_s": 169,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20222/09/1644422448_square_image.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Visión semanal informativa | Asignaturas pendientes: de la prevención de incendios al desperdicio alimentario",
+         "url": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_VISION_SEMANAL_INFORMATIVA_SER_PODCAST_1509_P/media/playser/audio/202612/26/5275397.mp3?dest=a_vivir_que_son_dos_dias",
+         "fecha": "2026-12-26T08:05+01:00",
+         "resumen": "Lourdes Lancho y Merche Negro, periodista que forma parte de Laintersección, conversan con Nacho Martín, bombero forestal y fundador de la oenegé SOS Wildfire, sobre la realidad de su gremio y la falta de medidas de prevención de…",
+         "audio": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_VISION_SEMANAL_INFORMATIVA_SER_PODCAST_1509_P/media/playser/audio/202612/26/5275397.mp3?dest=a_vivir_que_son_dos_dias",
+         "duracion": "23 min",
+         "duracion_s": 1400,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20213/11/1615471898_square_image.png",
+         "medio": ""
+        },
+        {
+         "titulo": "La nueva educación | Qué pedir en un restaurante cuando un rico paga la cuenta",
+         "url": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_LA_NUEVA_EDUCACION_SER_PODCAST_4497_P/media/playser/audio/202612/20/5266837.mp3?dest=a_vivir_que_son_dos_dias",
+         "fecha": "2026-12-20T11:06+01:00",
+         "resumen": "Raquel Peláez, subdirectora de S Moda, nos traslada una pregunta casi existencial: ¿qué debemos pedir en un restaurante cuándo el que paga la cuenta es rico? A raíz de una anécdota relacionada con Nicky Hilton, la hermana de París, nos…",
+         "audio": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_LA_NUEVA_EDUCACION_SER_PODCAST_4497_P/media/playser/audio/202612/20/5266837.mp3?dest=a_vivir_que_son_dos_dias",
+         "duracion": "15 min",
+         "duracion_s": 884,
+         "imagen": "https://recursosweb.prisaradio.com/fotos/original/010006168003.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Abro comillas | El diario de Iñaki Uriarte",
+         "url": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_ABRO_COMILLAS_SER_PODCAST_4496_P/media/playser/audio/202612/20/5266799.mp3?dest=a_vivir_que_son_dos_dias",
+         "fecha": "2026-12-20T08:30+01:00",
+         "resumen": "\"Ya llevo diez años con este diario. Hay días en que pienso que podría dejarlo pero creo que se ha convertido en una adicción\". Marc Bassets recupera el diario del escritor y crítico literario, Iñaki Uriarte.",
+         "audio": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_ABRO_COMILLAS_SER_PODCAST_4496_P/media/playser/audio/202612/20/5266799.mp3?dest=a_vivir_que_son_dos_dias",
+         "duracion": "4 min",
+         "duracion_s": 223,
+         "imagen": "https://recursosweb.prisaradio.com/fotos/original/010006168003.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Desayunando con... | Assumpta Serna \"Todos vamos a ser cuidadores o dependientes\" necesitamos un pacto de estado",
+         "url": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_DESAYUNANDO_CON_SER_PODCAST_1558_P/media/playser/audio/202612/20/5266765.mp3?dest=a_vivir_que_son_dos_dias",
+         "fecha": "2026-12-20T08:30+01:00",
+         "resumen": "Desayunamos con la actriz y ahora activista por los cuidados Assumpta Serna. Desde hace meses en sus redes denuncia el laberinto burocrático, la pésima atención y el olvido que tenemos con quienes necesitan cuidados y quienes les cuidan.…",
+         "audio": "https://prisa-es.mc.tritondigital.com/A_VIVIR_QUE_SON_DOS_DIAS_SEC_DESAYUNANDO_CON_SER_PODCAST_1558_P/media/playser/audio/202612/20/5266765.mp3?dest=a_vivir_que_son_dos_dias",
+         "duracion": "15 min",
+         "duracion_s": 896,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/202612/20/1797752520711_1797754071_square_img.png",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"duracion_max_min\": 25, \"excluir\": \"^El Mundo Today\", \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://fapi-top.prisasd.com/api/v2/feed-rss/playser/a-vivir-que-son-dos-dias/itunestfp\"}"
+      }
+     ]
+    },
+    {
+     "titulo": "Historia",
+     "fuentes": [
+      {
+       "nombre": "Curiosidades de la Historia · National Geographic",
+       "tipo": "podcast",
+       "web": "https://historia.nationalgeographic.com.es/",
+       "items": [
+        {
+         "titulo": "La historia real del obispo que repartía regalos",
+         "url": "https://www.ivoox.com/historia-real-del-obispo-repartia-regalos-audios-mp3_rf_185810950_1.html",
+         "fecha": "2026-12-25T06:00+01:00",
+         "resumen": "Nicolás de Mira fue durante la Edad Media uno de los santos más populares de la cristiandad. En el norte de Europa quedó asociado al reparto de regalos a final de año.",
+         "audio": "https://www.ivoox.com/historia-real-del-obispo-repartia-regalos_mf_185810950_feed_1.mp3",
+         "duracion": "8 min",
+         "duracion_s": 461,
+         "imagen": "https://static-1.ivoox.com/audios/8/a/5/9/8a598b9ea768655bc58def3c36c29c55_XXL.jpg",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"duracion_max_min\": 25, \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://feeds.ivoox.com/feed_fg_f1715166_filtro_1.xml\"}"
+      },
+      {
+       "nombre": "Episodios nacionales (Hoy por Hoy)",
+       "tipo": "podcast",
+       "web": "https://cadenaser.com/programa/hoy_por_hoy/",
+       "items": [],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"filtro\": \"^Episodios nacionales\", \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://fapi-top.prisasd.com/api/v2/feed-rss/playser/hoy-por-hoy/itunestfp\"}"
+      },
+      {
+       "nombre": "Estamos en la Historia (ABC)",
+       "tipo": "podcast",
+       "web": "https://www.abc.es/historia/",
+       "items": [
+        {
+         "titulo": "La milagrosa reconciliación navideña de la II Guerra Mundial",
+         "url": "https://omny.fm/shows/estamos-en-la-historia/de-nuestro-archivo-la-milagrosa-reconciliaci-n-navide-a-de-la-ii-guerra-mundial",
+         "fecha": "2026-12-25T02:30+01:00",
+         "resumen": "Los milagros existen. Y más todavía en fechas navideñas. En medio del fragor de una Europa que ardía durante la Segunda Guerra Mundial, la Nochebuena de 1944 abrió una grieta luminosa en la oscuridad. Mientras aliados y alemanes se…",
+         "audio": "https://traffic.omny.fm/d/clips/7e594858-42ba-4ecb-86d8-ad1a002e5281/5f0b3796-e5b4-4bf4-9997-ae660108cc7a/a0b32e51-734f-40a7-bfea-b52900c1cbff/audio.mp3?utm_source=Podcast&in_playlist=2d4ae1b5-1174-4021-b777-ae660108cc9b",
+         "duracion": "10 min",
+         "duracion_s": 577,
+         "imagen": "https://www.omnycontent.com/d/clips/7e594858-42ba-4ecb-86d8-ad1a002e5281/5f0b3796-e5b4-4bf4-9997-ae660108cc7a/a0b32e51-734f-40a7-bfea-b52900c1cbff/image.jpg?t=1798026705&size=Large",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"duracion_max_min\": 25, \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://www.omnycontent.com/d/playlist/7e594858-42ba-4ecb-86d8-ad1a002e5281/5f0b3796-e5b4-4bf4-9997-ae660108cc7a/2d4ae1b5-1174-4021-b777-ae660108cc9b/podcast.rss\"}"
+      },
+      {
+       "nombre": "Memoria de delfín (RNE)",
+       "tipo": "podcast",
+       "web": "https://www.rtve.es/play/audios/memoria-de-delfin/",
+       "items": [
+        {
+         "titulo": "JPelirrojo: Herbie Hancock",
+         "url": "https://www.rtve.es/play/audios/memoria-de-delfin/jpelirrojo-herbie-hancock/17357209/",
+         "fecha": "2026-12-21T03:05+01:00",
+         "resumen": "",
+         "audio": "https://ztnr.rtve.es/ztnr/17357209.mp3",
+         "duracion": "12 min",
+         "duracion_s": 690,
+         "imagen": "https://img.rtve.es/imagenes/jpelirrojo-herbie-hancock/01797260864791.jpg",
+         "medio": ""
+        },
+        {
+         "titulo": "David Zurdo: 'Los Superamigos'",
+         "url": "https://www.rtve.es/play/audios/memoria-de-delfin/david-zurdo-superamigos/17357176/",
+         "fecha": "2026-12-21T03:05+01:00",
+         "resumen": "",
+         "audio": "https://ztnr.rtve.es/ztnr/17357176.mp3",
+         "duracion": "13 min",
+         "duracion_s": 802,
+         "imagen": "https://img.rtve.es/imagenes/david-zurdo-superamigos/01797260616974.jpg",
+         "medio": ""
+        },
+        {
+         "titulo": "Patricia Costa: Los Chichos",
+         "url": "https://www.rtve.es/play/audios/memoria-de-delfin/patricia-costa-chichos/17357128/",
+         "fecha": "2026-12-21T03:05+01:00",
+         "resumen": "",
+         "audio": "https://ztnr.rtve.es/ztnr/17357128.mp3",
+         "duracion": "14 min",
+         "duracion_s": 819,
+         "imagen": "https://img.rtve.es/imagenes/patricia-costa-chichos/01797260135447.jpg",
+         "medio": ""
+        },
+        {
+         "titulo": "Pastora Vega: El estreno de 'Amarcord'",
+         "url": "https://www.rtve.es/play/audios/memoria-de-delfin/pastora-vega-estreno-amarcord/17357105/",
+         "fecha": "2026-12-21T03:05+01:00",
+         "resumen": "",
+         "audio": "https://ztnr.rtve.es/ztnr/17357105.mp3",
+         "duracion": "14 min",
+         "duracion_s": 826,
+         "imagen": "https://img.rtve.es/imagenes/pastora-vega-estreno-amarcord/01797259704571.jpg",
+         "medio": ""
+        },
+        {
+         "titulo": "Mara Peterssen: Chile, Vietnám e Irlanda del Norte en 1973",
+         "url": "https://www.rtve.es/play/audios/memoria-de-delfin/mara-peterssen-chile-vietnam-irlanda-del-norte-1973/17357068/",
+         "fecha": "2026-12-21T02:05+01:00",
+         "resumen": "",
+         "audio": "https://ztnr.rtve.es/ztnr/17357068.mp3",
+         "duracion": "12 min",
+         "duracion_s": 706,
+         "imagen": "https://img.rtve.es/imagenes/mara-peterssen-chile-vietnam-irlanda-del-norte-1973/01797259320869.jpg",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"duracion_max_min\": 25, \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://www.rtve.es/api/programas/90950/audios.rss\"}"
+      },
+      {
+       "nombre": "SER Historia · piezas cortas",
+       "tipo": "podcast",
+       "web": "https://cadenaser.com/programa/ser_historia/",
+       "items": [
+        {
+         "titulo": "Los Baños Árabes de Jaén",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_HISTORIA_SER_PODCAST_355_P/media/playser/audio/202612/22/5270388.mp3?dest=ser_historia",
+         "fecha": "2026-12-22T14:53+01:00",
+         "resumen": "Junto al arqueólogo de la Diputación de Jaén Vicente Barba viajamos al tiempo de los iberos en Jaén y también al legado andalusí, descubriendo los baños árabes de la ciudad que recientemente han abierto sus puertas al público, una visita…",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_HISTORIA_SER_PODCAST_355_P/media/playser/audio/202612/22/5270388.mp3?dest=ser_historia",
+         "duracion": "22 min",
+         "duracion_s": 1322,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20213/25/1616664179_square_image.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Jaén, patrimonio monumental",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_HISTORIA_SER_PODCAST_355_P/media/playser/audio/202612/22/5270377.mp3?dest=ser_historia",
+         "fecha": "2026-12-22T14:52+01:00",
+         "resumen": "Nos visita Pilar Parra, vicepresidenta primera de la Diputación de Jaén. Con ella conocemos el rico patrimonio monumental con que cuenta la provincia",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_HISTORIA_SER_PODCAST_355_P/media/playser/audio/202612/22/5270377.mp3?dest=ser_historia",
+         "duracion": "14 min",
+         "duracion_s": 861,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20213/25/1616664179_square_image.png",
+         "medio": ""
+        },
+        {
+         "titulo": "La historia pasada y presente del convento de Santo Domingo de Jaén",
+         "url": "https://prisa-es.mc.tritondigital.com/SER_HISTORIA_SER_PODCAST_355_P/media/playser/audio/202612/22/5270368.mp3?dest=ser_historia",
+         "fecha": "2026-12-22T14:50+01:00",
+         "resumen": "Ana Gabucio, restauradora, e Irene Montilla, codirectora del proyecto y profesora de Historia Medieval de la Universidad de Jaén, nos hablan de la parte previa a la historia del convento, la época árabe",
+         "audio": "https://prisa-es.mc.tritondigital.com/SER_HISTORIA_SER_PODCAST_355_P/media/playser/audio/202612/22/5270368.mp3?dest=ser_historia",
+         "duracion": "23 min",
+         "duracion_s": 1362,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20213/25/1616664179_square_image.png",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"duracion_max_min\": 25, \"duracion_min_min\": 5, \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://fapi-top.prisasd.com/api/v2/feed-rss/playser/ser-historia/itunestfp\"}"
+      }
+     ]
+    },
+    {
+     "titulo": "Cine",
+     "fuentes": [
+      {
+       "nombre": "Días de Cine (RTVE)",
+       "tipo": "rss",
+       "web": "https://www.rtve.es/play/videos/dias-de-cine/",
+       "items": [
+        {
+         "titulo": "Días de Cine: Clint Eastwood (1930 - 2026)",
+         "url": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-clint-eastwood-1930-2026/17373574/",
+         "fecha": "2026-12-24T13:27+01:00",
+         "resumen": "Con 96 años nos ha dejado una leyenda del cine, un gigante, Clint Eastwood, el último de los clásicos, se ha dicho hasta la saciedad, pero la transparencia de su modo de narrar lo corrobora. Actor totémico, ademas, en palabras de Orson…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://img.rtve.es/v/17373574/imgbackground/?w=800",
+         "medio": ""
+        },
+        {
+         "titulo": "Días De Cine: Genevieve Bujold",
+         "url": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-genevieve-bujold/17373566/",
+         "fecha": "2026-12-24T13:21+01:00",
+         "resumen": "Geneviève Bujold era una de esas actrices cuyo nombre en el reparto despertaba el interés por cualquier pelíclulapelícula. Alan Rudolph, Brian de Palma o David Cronenberg, entre otros, contaron con ella. Y nunca defraudó. Escuchar audio",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://img.rtve.es/v/17373566/imgbackground/?w=800",
+         "medio": ""
+        },
+        {
+         "titulo": "Días De Cine: Carta blanca",
+         "url": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-carta-blanca/17373563/",
+         "fecha": "2026-12-24T13:17+01:00",
+         "resumen": "Gerardo Herrero dirige Carta blanca, un thriller bélico ambientado en la Guerra del Rif de 1921 protagonizado por Iván Pellicer, Víctor Clavijo y Salva Reina. Escuchar audio",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://img.rtve.es/v/17373563/imgbackground/?w=800",
+         "medio": ""
+        },
+        {
+         "titulo": "Días De Cine: Ink",
+         "url": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-ink/17373557/",
+         "fecha": "2026-12-24T13:15+01:00",
+         "resumen": "\"Ink. el escándalo es noticia\" es la nueva película de Danny, Boyle (\"Trainspotting\"). Basada en la obra teatral homónima, cuenta, con un ritmo trepidante, la historia del relanzamiento de The sun, que se convirtió en un periódico…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://img.rtve.es/v/17373557/imgbackground/?w=800",
+         "medio": ""
+        },
+        {
+         "titulo": "Días De Cine: Lance Henricksen (1940 - 2026)",
+         "url": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-lance-henricksen-1940-2026/17373554/",
+         "fecha": "2026-12-24T13:13+01:00",
+         "resumen": "Icono de la ciencia ficción gracias a \"Aliens: El Regreso\", Lance Henriksen, fallecido a los 86 años, consiguió dotar de humanidad al reverso oscuro de la existencia en títulos como \"Pumpkinhead\" o \"Los viajeros de la noche\". Casi al…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://img.rtve.es/v/17373554/imgbackground/?w=800",
+         "medio": ""
+        },
+        {
+         "titulo": "Días De Cine: Cobarde",
+         "url": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-cobarde/17373550/",
+         "fecha": "2026-12-24T13:11+01:00",
+         "resumen": "Lukas Dhont posee una sensibilidad desarmante. Y lo vuelve a demostrar en \"Cobarde\", una historia de amor entre dos soldados durante la Primera Guerra Mundial. Escuchar audio",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://img.rtve.es/v/17373550/imgbackground/?w=800",
+         "medio": ""
+        },
+        {
+         "titulo": "Días De Cine: Puedes verlo todo (You Can see Everything)",
+         "url": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-puedes-verlo-todo-you-can-see-everything/17373547/",
+         "fecha": "2026-12-24T13:08+01:00",
+         "resumen": "Puedes verlo todo… y aun así no saber qué creer. El documental de Nathan Fielder y Lance Oppenheim sigue a Elizabeth Holmes y a su pareja, Billy Evans, en los meses previos a su ingreso en prisión, tras la condena por el fraude de…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://img.rtve.es/v/17373547/imgbackground/?w=800",
+         "medio": ""
+        },
+        {
+         "titulo": "Días De Cine: Sucederá esta noche",
+         "url": "https://www.rtve.es/play/videos/dias-de-cine/dias-cine-sucedera-esta-noche/17373543/",
+         "fecha": "2026-12-24T13:05+01:00",
+         "resumen": "Nanni Moretti se pone romántico en su última película. \"Sucederá esta noche\" es una historia de amor -casi- a la antigua usanza que sigue, a lo largo de los años, los encuentros y desencuentros de una pareja destinada a vivir una…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://img.rtve.es/v/17373543/imgbackground/?w=800",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"comprobar_paywall\": false, \"seccion\": \"audio\", \"tipo\": \"rss\", \"url\": \"https://www.rtve.es/api/programas/20210/videos.rss\"}"
+      },
+      {
+       "nombre": "De cine (Radio 5)",
+       "tipo": "podcast",
+       "web": "https://www.rtve.es/play/audios/de-cine/",
+       "items": [],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://api.rtve.es/api/programas/1920/audios.rss\"}"
+      },
+      {
+       "nombre": "El Cine en la SER",
+       "tipo": "podcast",
+       "web": "https://cadenaser.com/programa/el_cine_en_la_ser/",
+       "items": [
+        {
+         "titulo": "'Puedes verlo todo', el documental del año de Nathan Fielder que disecciona la verdad",
+         "url": "https://prisa-es.mc.tritondigital.com/EL_CINE_EN_LA_SER_SER_PODCAST_327_P/media/playser/audio/202612/18/5264787.mp3?dest=el_cine_en_la_ser",
+         "fecha": "2026-12-26T08:00+01:00",
+         "resumen": "Era improbable pensar que un documental de tres horas se convirtiera en un auténtico fenómeno de crítica y taquilla. Eso solo puede pasar si detrás está un creador tan particular como Nathan Fielder y una historia tan jugosa como la de…",
+         "audio": "https://prisa-es.mc.tritondigital.com/EL_CINE_EN_LA_SER_SER_PODCAST_327_P/media/playser/audio/202612/18/5264787.mp3?dest=el_cine_en_la_ser",
+         "duracion": "30 min",
+         "duracion_s": 1808,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/202612/18/1797590166434_1797590271_square_img.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Las mejores películas de 2026: memoria histórica, documentales y el gran año del cine español",
+         "url": "https://prisa-es.mc.tritondigital.com/EL_CINE_EN_LA_SER_SER_PODCAST_327_P/media/playser/audio/202612/18/5264781.mp3?dest=el_cine_en_la_ser",
+         "fecha": "2026-12-24T07:00+01:00",
+         "resumen": "La Navidad es una época fantástica para el cine y luego discutir las películas en las reuniones familiares o de amigos. Por eso en este episodio repasamos la lista con nuestros títulos favoritos del año. Hay algunos previsibles, otros no…",
+         "audio": "https://prisa-es.mc.tritondigital.com/EL_CINE_EN_LA_SER_SER_PODCAST_327_P/media/playser/audio/202612/18/5264781.mp3?dest=el_cine_en_la_ser",
+         "duracion": "58 min",
+         "duracion_s": 3478,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/202612/18/1797589703418_1797589816_square_img.png",
+         "medio": ""
+        },
+        {
+         "titulo": "La repetida fórmula de los King en 'Cupertino' y la serie de 'La sociedad de la nieve'",
+         "url": "https://prisa-es.mc.tritondigital.com/EL_CINE_EN_LA_SER_SER_PODCAST_327_P/media/playser/audio/202612/17/5263579.mp3?dest=el_cine_en_la_ser",
+         "fecha": "2026-12-20T08:00+01:00",
+         "resumen": "Hay un tipo de series que han funcionado muy bien en la televisión convencional y que ahora han dado el salto al streaming. Lo hacen, en parte, por la figura de sus creadores. El matrimonio King, responsable de 'The Good Wife', vuelve con…",
+         "audio": "https://prisa-es.mc.tritondigital.com/EL_CINE_EN_LA_SER_SER_PODCAST_327_P/media/playser/audio/202612/17/5263579.mp3?dest=el_cine_en_la_ser",
+         "duracion": "16 min",
+         "duracion_s": 978,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/202612/17/1797523363405_1797523480_square_img.png",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://fapi-top.prisasd.com/api/v2/feed-rss/playser/el-cine-en-la-ser/itunestfp\"}"
+      },
+      {
+       "nombre": "Alejandro G. Calvo (canal propio)",
+       "tipo": "youtube",
+       "web": "https://www.youtube.com/@Alejandrogcalvo",
+       "items": [],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"canal\": \"UC5-xVwDjKcp3hYz2WGRADZQ\", \"seccion\": \"audio\", \"tipo\": \"youtube\"}"
+      },
+      {
+       "nombre": "Alejandro G. Calvo en SensaCine",
+       "tipo": "youtube",
+       "web": "https://www.youtube.com/@sensacineSPAIN",
+       "items": [
+        {
+         "titulo": "Las Mejores Películas de 2026 | TOP 50",
+         "url": "https://www.youtube.com/watch?v=hoEFaPTvLCE",
+         "fecha": "2026-12-20T20:00+01:00",
+         "resumen": "#bestmovies #2026 #top ¿Cuáles han sido las películas que realmente nos han marcado este año? Alejandro G. Calvo repasa los estrenos más potentes de 2026 en España en nuestro tradicional TOP 50. Desde el blockbuster más espectacular hasta…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://i1.ytimg.com/vi/hoEFaPTvLCE/hqdefault.jpg",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"canal\": \"UCJYVHccXMzmaYeqDglwtRdA\", \"filtro\": \"Alejandro G\\\\.? ?Calvo|Calvo|directo|en vivo|crítica\", \"seccion\": \"audio\", \"tipo\": \"youtube\"}"
+      },
+      {
+       "nombre": "Todopoderosos",
+       "tipo": "podcast",
+       "web": "https://www.ivoox.com/podcast-todopoderosos_sq_f1189399_1.html",
+       "items": [],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://feeds.feedburner.com/todopoderosos\"}"
+      },
+      {
+       "nombre": "Kinótico",
+       "tipo": "youtube",
+       "web": "https://kinotico.es/",
+       "items": [
+        {
+         "titulo": "Kinótico 536. Top Kinótico 2026. Las 50 mejores series y películas del año",
+         "url": "https://www.youtube.com/watch?v=Y8YA504ZPzc",
+         "fecha": "2026-12-24T06:30+01:00",
+         "resumen": "En esta semana de Navidad, el podcast semanal de Kinótico se viste de gala para ofrecerte el Top Kinótico 2026, la votación de decenas de periodistas de España y del mundo. Como venimos haciendo desde hace 11 años, elegimos las mejores…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://i2.ytimg.com/vi/Y8YA504ZPzc/hqdefault.jpg",
+         "medio": ""
+        },
+        {
+         "titulo": "PREMIOS FORQUÉ 2026: Alfombra roja y previa a la gala #32Forqué",
+         "url": "https://www.youtube.com/watch?v=5iNg1VgJvS8",
+         "fecha": "2026-12-19T21:25+01:00",
+         "resumen": "¡Arrancamos la temporada de premios con los Premios Forqué 2026! El equipo de Kinótico se traslada a la alfombra roja para cubrirla en directo de la mano de Mariajo Arias, Dani Mantilla y David Martos. Por los micrófonos de Kinótico…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://i2.ytimg.com/vi/5iNg1VgJvS8/hqdefault.jpg",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"canal\": \"UCUTguDBAYQXmo2RgcHz60uA\", \"seccion\": \"audio\", \"tipo\": \"youtube\"}"
+      }
+     ]
+    },
+    {
+     "titulo": "Arte y música",
+     "fuentes": [
+      {
+       "nombre": "La casa azul (La Ventana)",
+       "tipo": "podcast",
+       "web": "https://cadenaser.com/programa/la_ventana/",
+       "items": [],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"filtro\": \"^La casa azul\", \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://fapi-top.prisasd.com/podcast/playser/la_ventana/itunestfp/podcast.xml\"}"
+      },
+      {
+       "nombre": "Píntalo de negro. El soul y sus historias (Radio 5)",
+       "tipo": "podcast",
+       "web": "https://www.rtve.es/play/audios/pintalo-de-negro-el-soul-y-sus-historias/",
+       "items": [
+        {
+         "titulo": "Píntalo de negro. El soul y sus historias - El soul celebra la Navidad - 24/12/26",
+         "url": "https://www.rtve.es/play/audios/pintalo-de-negro-el-soul-y-sus-historias/pintalo-negro-soul-historias-soul-celebra-navidad-24-12-26/17369166/",
+         "fecha": "2026-12-24T12:25+01:00",
+         "resumen": "Fue exactamente en 1644 cuando Oliver Cromwell y su parlamento dominado por reformistas puritanos prohibieron en Inglaterra la celebración de la Navidad, que consideraban una tradición papista y derrochadora, y prohibieron también los…",
+         "audio": "https://ztnr.rtve.es/ztnr/17369166.mp3",
+         "duracion": "7 min",
+         "duracion_s": 443,
+         "imagen": "https://img.rtve.es/imagenes/pintalo-negro-soul-historias-soul-celebra-navidad-24-12-26/01797859858914.png",
+         "medio": ""
+        },
+        {
+         "titulo": "Píntalo de negro. El soul y sus historias - Anita Ward cumple 70 años - 22/12/26",
+         "url": "https://www.rtve.es/play/audios/pintalo-de-negro-el-soul-y-sus-historias/pintalo-negro-soul-historias-anita-ward-cumple-70-anos-22-12-26/17368747/",
+         "fecha": "2026-12-22T12:25+01:00",
+         "resumen": "Nacida en Memphis en 1956, licenciada en Psicología, Anita Ward se coronó en el trono de la música de baile con una cálida balada disco soul titulada “Ring my bell”, compuesta por una leyenda del soul sureño, Frederick Knight, que la…",
+         "audio": "https://ztnr.rtve.es/ztnr/17368747.mp3",
+         "duracion": "7 min",
+         "duracion_s": 414,
+         "imagen": "https://img.rtve.es/imagenes/pintalo-negro-soul-historias-anita-ward-cumple-70-anos-22-12-26/01797847235105.jpg",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://api.rtve.es/api/adapter/programas/111390/audios.rss\"}"
+      }
+     ]
+    },
+    {
+     "titulo": "Humor",
+     "fuentes": [
+      {
+       "nombre": "Nadie Sabe Nada",
+       "tipo": "podcast",
+       "web": "https://cadenaser.com/programa/nadie_sabe_nada/",
+       "items": [
+        {
+         "titulo": "Nadie Sabe Nada | 14x16 | El universo es la habitación de un adolescente",
+         "url": "https://prisa-es.mc.tritondigital.com/NADIE_SABE_NADA_SER_PODCAST_488_P/media/playser/audio/202612/14/5256473.mp3?dest=nadie_sabe_nada",
+         "fecha": "2026-12-19T12:45+01:00",
+         "resumen": "Ep . 519: En este 'Nadie Sabe Nada' viajamos al centro del universo con Andreu Buenafuente y Berto Romero sin ox í geno ni trajes de astronauta. Tenemos la mejor imagen captada por el telescopio Nancy Grace Roman y nosotros la lanzamos a…",
+         "audio": "https://prisa-es.mc.tritondigital.com/NADIE_SABE_NADA_SER_PODCAST_488_P/media/playser/audio/202612/14/5256473.mp3?dest=nadie_sabe_nada",
+         "duracion": "54 min",
+         "duracion_s": 3255,
+         "imagen": "https://sdmedia.playser.cadenaser.com/playser/image/20233/31/1680287953_square_image.png",
+         "medio": ""
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"audio\", \"tipo\": \"podcast\", \"url\": \"https://fapi-top.prisasd.com/podcast/playser/nadie_sabe_nada/itunestfp/podcast.xml\"}"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prensa",
+   "titulo": "Leer",
+   "grupos": [
+    {
+     "titulo": "Columnas",
+     "fuentes": [
+      {
+       "nombre": "Manuel Jabois",
+       "tipo": "autor",
+       "web": "https://elpais.com/autor/manuel-jabois-sueiro/",
+       "items": [
+        {
+         "titulo": "Manuel Jabois recuerda a Clint Eastwood: \"Él vivió casi 100 años y rodó hasta el final\"",
+         "url": "https://cadenaser.com/nacional/2026/12/23/manuel-jabois-recuerda-a-clint-eastwood-el-vivio-casi-100-anos-y-rodo-hasta-el-final-cadena-ser/",
+         "fecha": "2026-12-23T03:15+01:00",
+         "resumen": "El periodista de 'El País' recuerda al actor fallecido este miércoles a los 96 años ...",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://cadenaser.com/resizer/v2/DA2IFOLJBRCX3CP3W4RMWYQJZI.jpg?auth=f68e9a1b5b0cf56b74b8284cd400e6284a7b8dee57a85b5f3600ef4d6d6f0910&quality=70&width=1200&height=675&smart=true",
+         "medio": "cadenaser.com"
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"alias\": [\"Manuel Jabois Sueiro\"], \"buscar\": [\"\\\"Manuel Jabois\\\"\", \"\\\"Manuel Jabois\\\" site:cadenaser.com\", \"\\\"Manuel Jabois\\\" site:elpais.com\"], \"seccion\": \"prensa\", \"tipo\": \"autor\"}"
+      },
+      {
+       "nombre": "Juan Tallón",
+       "tipo": "autor",
+       "web": "https://www.elperiodico.com/es/autores/juan-tallon.html",
+       "items": [
+        {
+         "titulo": "Mille cose di Juan Tallón",
+         "url": "https://www.sololibri.net/Mille-cose-Juan-Tallon.html",
+         "fecha": "2026-12-24T04:00+01:00",
+         "resumen": "Guanda, 2026 - Ambientata in un'afosa estate spagnola, la storia di Travis e Anne è la quintessenza della vita frenetica che tutti noi conduciamo, nonché un monito lanciato a tutti i lettori e le lett ...",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.sololibri.net/local/cache-gd2/32/cd0671f31a234198edfbd8f48d6227.jpg?1798110002",
+         "medio": "sololibri.net"
+        },
+        {
+         "titulo": "Esta agradable opacidad",
+         "url": "https://cadenaser.com/nacional/2026/12/20/esta-agradable-opacidad-cadena-ser/",
+         "fecha": "2026-12-20T03:56+01:00",
+         "resumen": "Salí una breve temporada con una chica encantadora, nada más llegar al instituto. Lo tenía todo. Era divertida, aunque juiciosa, alta, buenísima en matemáticas y latín. Pero ella no sabía que salíamos ...",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://cadenaser.com/resizer/v2/3VONJ5PUIJBWXKTS4FHZ5PCQBE.png?auth=55d9c6316370678078ff12c1c80667744df86cf661602e7e43d74cc5fddbccc7&quality=70&width=1200&height=675&focal=636,276",
+         "medio": "cadenaser.com"
+        }
+       ],
+       "descartados_pago": 3,
+       "error": null,
+       "motivos_descarte": {
+        "el periódico lo marca como contenido de pago": 3
+       },
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"alias\": [\"Juan Tallón Salgado\"], \"buscar\": [\"\\\"Juan Tallón\\\"\", \"\\\"Juan Tallón\\\" site:cadenaser.com\", \"\\\"Juan Tallón\\\" site:elperiodico.com\", \"\\\"Juan Tallón\\\" site:farodevigo.es\", \"\\\"Juan Tallón\\\" site:elperiodicodearagon.com\", \"\\\"Juan Tallón\\\" site:laopinioncoruna.es\"], \"seccion\": \"prensa\", \"tipo\": \"autor\"}"
+      },
+      {
+       "nombre": "EL PAÍS · Opinión",
+       "tipo": "rss",
+       "web": "https://elpais.com/opinion/",
+       "items": [
+        {
+         "titulo": "Sciammarella: Álvaro García Ortiz",
+         "url": "https://elpais.com/opinion/2026-12-25/sciammarella-alvaro-garcia-ortiz.html",
+         "fecha": "2026-12-25T05:30+01:00",
+         "resumen": "Viñeta del 25 y 26 de diciembre de 2026",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.elpais.com/resizer/v2/IMC3KZ7ZP5AGDA26LSDDCZDUCM.jpg?auth=144dfa2d4e92057446ba4878d91bb02ee11fc891c35785369caf5e7e0b025609",
+         "medio": "elpais.com"
+        },
+        {
+         "titulo": "“Ojalá existiera un virus que atacara la crueldad hasta hacerla desaparecer”, desea un lector",
+         "url": "https://elpais.com/opinion/2026-12-25/ojala-existiera-un-virus-que-atacara-la-crueldad-hasta-hacerla-desaparecer-desea-un-lector.html",
+         "fecha": "2026-12-25T05:30+01:00",
+         "resumen": "El buzón del director contiene escritos sobre la ambición por un mundo más humano, por mejorar la sanidad pública; animan a los jóvenes a no callarse y recuerdan a tantos que viven muy lejos de sus seres queridos",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.elpais.com/resizer/v2/GBZYKU4TENAMPAZ733AFQPDMWQ.jpg?auth=f44960d94df59fb53aeb1fa636df6fc08c53a82ee5fd33bd39eefcf4ba10354c",
+         "medio": "elpais.com"
+        },
+        {
+         "titulo": "Flavita Banana: ¿y mañana?",
+         "url": "https://elpais.com/opinion/2026-12-24/flavita-banana-y-manana.html",
+         "fecha": "2026-12-24T05:30+01:00",
+         "resumen": "Viñeta del 24 de diciembre de 2026",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.elpais.com/resizer/v2/5WBLYICBHNAXNFFDVLG3IEW42A.jpg?auth=4b4e1d9ca78074d1b9817878de7713dac227ccabcd67a497f44700da91833e23",
+         "medio": "elpais.com"
+        },
+        {
+         "titulo": "Peridis: la tercera autoridad",
+         "url": "https://elpais.com/opinion/2026-12-24/peridis-la-tercera-autoridad.html",
+         "fecha": "2026-12-24T05:30+01:00",
+         "resumen": "Viñeta del 24 de diciembre de 2026",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.elpais.com/resizer/v2/DSWC7BNQDZGTXIFGDYVBVCLDZU.jpg?auth=a9eabaa4546ae3b3f43778846cf68b30f7f60cd39686804c90194303ccd11b27",
+         "medio": "elpais.com"
+        },
+        {
+         "titulo": "Un lector: “Educar en la bondad es una de las mejores inversiones para construir un mundo más humano, justo y habitable”",
+         "url": "https://elpais.com/opinion/2026-12-24/un-lector-educar-en-la-bondad-es-una-de-las-mejores-inversiones-para-construir-un-mundo-mas-humano-justo-y-habitable.html",
+         "fecha": "2026-12-24T05:30+01:00",
+         "resumen": "Las cartas estos días defienden la importancia de ser buenas personas, de construir una sociedad más humana, sin tantas prisas, y políticos que se respeten",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.elpais.com/resizer/v2/YCOUIEQDJZGH7G343Y5K6D2U4A.jpg?auth=e109a3ebb553ca8aa697c1c6ca4cdaf98772c8fc81ae3bba299073098238adc3",
+         "medio": "elpais.com"
+        },
+        {
+         "titulo": "Ya es firme: “Se acabó”",
+         "url": "https://elpais.com/opinion/2026-12-24/ya-es-firme-se-acabo.html",
+         "fecha": "2026-12-24T05:30+01:00",
+         "resumen": "La sentencia del Supremo sobre el ‘caso Rubiales’ asume el cambio social que ha dejado de tolerar o normalizar la agresión sexual",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.elpais.com/resizer/v2/FA7ELX7L5ZGGZKF7H3N2J3QBHQ.jpg?auth=1e3775ef34b3df4703bdaed5cb4558a5dc2a356687ab4982e11861cb647c313b",
+         "medio": "elpais.com"
+        },
+        {
+         "titulo": "Defender el plurilingüismo, defender España",
+         "url": "https://elpais.com/opinion/2026-12-23/defender-el-plurilinguismo-defender-espana.html",
+         "fecha": "2026-12-23T21:54+01:00",
+         "resumen": "Imponer el castellano como lengua única en el Congreso sería un desprecio a la diversidad del país y el derecho a emplear las lenguas oficiales",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.elpais.com/resizer/v2/IBQCS3CN7ZDCHLRY5RACX3KHRY.jpg?auth=0e9f8063233445f925f76ec35d0b3355637f02ada20cd610463f7eba4a0dd79c",
+         "medio": "elpais.com"
+        },
+        {
+         "titulo": "El Roto: Gloria",
+         "url": "https://elpais.com/opinion/2026-12-23/el-roto-gloria.html",
+         "fecha": "2026-12-23T05:30+01:00",
+         "resumen": "Viñeta del 23 de diciembre de 2026",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.elpais.com/resizer/v2/IQN7QFHPMJD6PLEOBUUFSHKRUA.jpg?auth=a624821ad1211b632579b1b726843c9125f21327184b075cf3f325b16aa1d06d",
+         "medio": "elpais.com"
+        },
+        {
+         "titulo": "La memoria de los márgenes",
+         "url": "https://elpais.com/opinion/2026-12-23/la-memoria-de-los-margenes.html",
+         "fecha": "2026-12-23T05:30+01:00",
+         "resumen": "La muerte del cantante de Los Calis reaviva un legado que nació en las periferia y hoy es patrimonio común y llega hasta Rosalía",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.elpais.com/resizer/v2/TI2DUXGZEBBQBDUZ3L37OR64LE.jpg?auth=a0bc34253a9d3732d94f16f60f6346aa316ef7d0f4b83e209fd7a0f14f2436f9",
+         "medio": "elpais.com"
+        },
+        {
+         "titulo": "Sciammarella: Cayetana Álvarez de Toledo",
+         "url": "https://elpais.com/opinion/2026-12-23/sciammarella-cayetana-alvarez-de-toledo.html",
+         "fecha": "2026-12-23T05:30+01:00",
+         "resumen": "Viñeta del 23 de diciembre de 2026",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.elpais.com/resizer/v2/TMVVFGIPFZFCTJ5K2N4AOI2IVA.jpg?auth=e38e1d7aafbbf64782593c22fe6a03b25f54286978574b68b925cd18391cd0d3",
+         "medio": "elpais.com"
+        }
+       ],
+       "descartados_pago": 15,
+       "error": null,
+       "motivos_descarte": {
+        "no se puede abrir (HTTP 403)": 8,
+        "el periódico lo marca como contenido de pago": 7
+       },
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"max_por_fuente\": 10, \"seccion\": \"prensa\", \"tipo\": \"rss\", \"url\": \"https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/opinion/portada\"}"
+      },
+      {
+       "nombre": "Zenda · columnas y entrevistas",
+       "tipo": "rss",
+       "web": "https://www.zendalibros.com/",
+       "items": [
+        {
+         "titulo": "El manifiesto comunista, de Karl Marx y Friedrich Engels",
+         "url": "https://www.zendalibros.com/el-manifiesto-comunista-de-karl-marx-y-friedrich-engels/",
+         "fecha": "2026-12-26T05:00+01:00",
+         "resumen": "Esta edición especial del clásico del pensamiento político occidental ha sido traducida por Jacobo Muñoz e ilustrada por Fernando Vicente. Un clásico que analiza las contradicciones del capitalismo y cuya influencia en la historia del…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://cdn.zendalibros.com/wp-content/uploads/2026/12/el-manifiesto-comunista-marx-engels.jpg",
+         "medio": "zendalibros.com"
+        },
+        {
+         "titulo": "5 poemas de La escalera de harina, de Teresa Agustín",
+         "url": "https://www.zendalibros.com/5-poemas-de-la-escalera-de-harina-de-teresa-agustin/",
+         "fecha": "2026-12-26T05:00+01:00",
+         "resumen": "Este poemario explora los territorios de la memoria, el amor y la pérdida a través de las pequeñas revelaciones de la vida cotidiana.Una reflexión poética sobre la fragilidad de la existencia, el paso del tiempo y la persistencia del amor…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://cdn.zendalibros.com/wp-content/uploads/2026/12/la-escalera-de-harina-teresa-agustin.jpg",
+         "medio": "zendalibros.com"
+        },
+        {
+         "titulo": "Zenda recomienda: El simple arte de matar, de Raymond Chandler",
+         "url": "https://www.zendalibros.com/zenda-recomienda-el-simple-arte-de-matar-de-raymond-chandler/",
+         "fecha": "2026-12-26T05:00+01:00",
+         "resumen": "La propia editorial apunta, acerca del libro: “En el ensayo «El simple arte de matar», Raymond Chandler critica a los escritores que convirtieron la literatura policíaca en un género ligero centrado en la resolución de un enigma y…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://cdn.zendalibros.com/wp-content/uploads/2026/12/raymond-chandler-el-simple-acto-de-matar.webp",
+         "medio": "zendalibros.com"
+        },
+        {
+         "titulo": "La Inglaterra victoriana que no aparece en los libros de Historia",
+         "url": "https://www.zendalibros.com/la-inglaterra-victoriana-que-no-aparece-en-los-libros-de-historia/",
+         "fecha": "2026-12-26T05:00+01:00",
+         "resumen": "Este libro nos descubre el lado más oscuro y sorprendente de la Inglaterra victoriana, una época en la que el progreso científico convivía con las supersticiones, la hipocresía moral y las costumbres más extravagantes. Desde la fotografía…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://cdn.zendalibros.com/wp-content/uploads/2026/12/la-fascinante-historia-de-la-epoca-victoriana-eduardo-caamano-scaled.jpg",
+         "medio": "zendalibros.com"
+        },
+        {
+         "titulo": "Sophie Calle y el dolor como última forma de amar",
+         "url": "https://www.zendalibros.com/sophie-calle-y-el-dolor-como-ultima-forma-de-amar/",
+         "fecha": "2026-12-26T05:00+01:00",
+         "resumen": "Imagina que temes alejarte de tu pareja, que añoras su presencia durante todo el viaje, le escribes cartas y planeas el reencuentro en Nueva Delhi, al terminar la estancia. Compras ropa de seda para la ocasión e imaginas las…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://cdn.zendalibros.com/wp-content/uploads/2026/03/dolor-exquisito-sophie-calle-e1774308814743.jpg",
+         "medio": "zendalibros.com"
+        },
+        {
+         "titulo": "El resquebrajamiento de la cultura",
+         "url": "https://www.zendalibros.com/el-resquebrajamiento-de-la-cultura/",
+         "fecha": "2026-12-26T05:00+01:00",
+         "resumen": "Una prueba de ello es su última obra, Fatherland, que narra el retorno de Thomas Mann a su anhelada Weimar tras la Segunda Guerra Mundial y en pleno desarrollo de la Guerra Fría. Es un período de restauración, pero al mismo tiempo de…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://cdn.zendalibros.com/wp-content/uploads/2026/12/fatherland_1.webp",
+         "medio": "zendalibros.com"
+        },
+        {
+         "titulo": "26 de diciembre de 1936: La dimisión de Carrillo",
+         "url": "https://www.zendalibros.com/26-de-diciembre-de-1936-la-dimision-de-carrillo/",
+         "fecha": "2026-12-26T00:11+01:00",
+         "resumen": "Para conmemorar el 90º aniversario de la Guerra Civil, José Ángel Mañas recrea en Zenda, día por día en esta sección, lo que aconteció en 1936, quizá el año más trascendental de toda la historia reciente de España. La entrada 26 de…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://cdn.zendalibros.com/wp-content/uploads/2026/12/miaja-carrillo.jpg",
+         "medio": "zendalibros.com"
+        },
+        {
+         "titulo": "De las memorias de Joe Biden a Naomi Klein y Donna Leon: la no ficción que viene en 2027",
+         "url": "https://www.zendalibros.com/de-las-memorias-de-joe-biden-a-naomi-klein-y-donna-leon-la-no-ficcion-que-viene-en-2027/",
+         "fecha": "2026-12-25T23:53+01:00",
+         "resumen": "Memorias y ensayos internacionales Prométeme, América, la autobiografía de Joe Biden en la que repasa los desafíos de sus años al frente de la Casa Blanca. Contraluz. Backstage: Un viaje literario, de Donna Leon. La reina de la novela…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://cdn.zendalibros.com/wp-content/uploads/2026/12/joe-biden.webp",
+         "medio": "zendalibros.com"
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"max_por_fuente\": 8, \"seccion\": \"prensa\", \"tipo\": \"rss\", \"url\": \"https://www.zendalibros.com/feed/\"}"
+      },
+      {
+       "nombre": "Enrique Ballester",
+       "tipo": "autor",
+       "web": "https://www.elperiodico.com/es/autores/enrique-ballester.html",
+       "items": [],
+       "descartados_pago": 2,
+       "error": null,
+       "motivos_descarte": {
+        "el periódico lo marca como contenido de pago": 2
+       },
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"buscar\": [\"\\\"Enrique Ballester\\\"\", \"\\\"Enrique Ballester\\\" site:elperiodico.com\", \"\\\"Enrique Ballester\\\" site:elperiodicomediterraneo.com\"], \"seccion\": \"prensa\", \"tipo\": \"autor\"}"
+      },
+      {
+       "nombre": "Edu Galán (Zenda)",
+       "tipo": "rss",
+       "web": "https://www.zendalibros.com/author/edugalan/",
+       "items": [],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"prensa\", \"tipo\": \"rss\", \"url\": \"https://www.zendalibros.com/author/edugalan/feed/\"}"
+      },
+      {
+       "nombre": "Marta D. Riezu · «Radicales libres» (ELLE)",
+       "tipo": "autor",
+       "web": "https://www.elle.com/es/",
+       "items": [
+        {
+         "titulo": "Marta D. Riezu (Radicales libres): “Ser político e ir hecho un desastre es una absoluta falta de respeto al ciudadano”",
+         "url": "https://www.elle.com/es/living/ocio-cultura/a74769351/marta-d-riezu-columna-politico-desastre/",
+         "fecha": "2026-12-23T03:28+01:00",
+         "resumen": "Una de las personas a las que Maragall abraza con más emoción es a Alfonso de Borbón y Dampierre, feliz pero con la mirada triste. Dos años antes, en 1984, había tenido un accidente de coche muy grave ...",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://hips.hearstapps.com/hmg-prod/images/5d0d9ccf-5475-4483-9b92-46e88819e590.jpeg?crop=1xw:0.539xh;0xw,0.311xh&resize=1200:*",
+         "medio": "elle.com"
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"buscar\": [\"\\\"Marta D. Riezu\\\" site:elle.com\", \"\\\"Riezu\\\" site:elle.com\", \"\\\"Marta D. Riezu\\\"\"], \"seccion\": \"prensa\", \"tipo\": \"autor\"}"
+      },
+      {
+       "nombre": "Enric González",
+       "tipo": "autor",
+       "web": "https://www.eldiario.es/autores/enric-gonzalez/",
+       "items": [],
+       "descartados_pago": 1,
+       "error": null,
+       "motivos_descarte": {
+        "el periódico lo marca como contenido de pago": 1
+       },
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"buscar\": [\"\\\"Enric González\\\"\", \"\\\"Enric González\\\" site:cadenaser.com\", \"\\\"Enric González\\\" site:ara.cat\", \"\\\"Enric González\\\" site:lavozdelsur.es\"], \"feeds\": [\"https://www.eldiario.es/rss/autores/enric-gonzalez/\"], \"seccion\": \"prensa\", \"tipo\": \"autor\"}"
+      }
+     ]
+    },
+    {
+     "titulo": "Historia",
+     "fuentes": [
+      {
+       "nombre": "Historia y Vida · Historia contemporánea",
+       "tipo": "rss",
+       "web": "https://www.lavanguardia.com/historiayvida/historia-contemporanea",
+       "items": [
+        {
+         "titulo": "Habla, pueblo, habla: la sintonía de la transición que llegó con las muñecas de Famosa y el turrón",
+         "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261226/11717047/habla-pueblo-habla-sintonia-transicion-llego-munecas-famosa-turron.html",
+         "fecha": "2026-12-26T00:05+01:00",
+         "resumen": "El Gobierno de Adolfo Suárez contrató a los creativos de los populares anuncios navideños de los 70 para poner música al referéndum por la reforma política",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/25/6b2edd7fa7482.jpeg",
+         "medio": "lavanguardia.com"
+        },
+        {
+         "titulo": "Clint Eastwood, el último cineasta del Hollywood clásico",
+         "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261223/11715969/clint-eastwood-ultimo-cineasta-hollywood-clasico.html",
+         "fecha": "2026-12-23T18:21+01:00",
+         "resumen": "Fue mítico como actor y desmitificador como director. Último superviviente del Hollywood de los estudios, a lo largo de sus más de cuarenta películas revisó, uno a uno, los tópicos fundacionales de Estados Unidos y su propio estereotipo…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/23/6b2b81bb6ed90.jpeg",
+         "medio": "lavanguardia.com"
+        },
+        {
+         "titulo": "Bogart, Hepburn y un director obsesionado con cazar un elefante: 75 años de 'La reina de África'",
+         "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261223/11714210/bogart-hepburn-director-obsesionado-cazar-elefante-75-anos-reina-africa.html",
+         "fecha": "2026-12-23T06:30+01:00",
+         "resumen": "Este 23 de diciembre se cumplen tres cuartos de siglo del estreno del clásico de John Huston 'La reina de África', fruto de un rodaje caótico, con hormigas soldado, diarrea, disentería y un barco hundido",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/21/6b2951a75b1cc.r_d.477-285-0.jpeg",
+         "medio": "lavanguardia.com"
+        },
+        {
+         "titulo": "Melilla, de fortaleza olvidada a vibrante ciudad colonial (1860-1920)",
+         "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261221/11712171/melilla-fortaleza-olvidada-vibrante-ciudad-colonial-1860-1920.html",
+         "fecha": "2026-12-21T06:30+01:00",
+         "resumen": "Conocida hoy como la ciudad de las cuatro culturas, Melilla debe su cosmopolitismo a su ubicación estratégica, a su pasado como puerto franco y a unas relaciones intermitentemente cordiales con sus vecinos",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b254a3436221.r_d.430-247-0.jpeg",
+         "medio": "lavanguardia.com"
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"prensa\", \"tipo\": \"rss\", \"url\": \"https://www.lavanguardia.com/rss/historiayvida/historia-contemporanea.xml\"}"
+      },
+      {
+       "nombre": "Muy Historia",
+       "tipo": "rss",
+       "web": "https://www.muyinteresante.com/historia/",
+       "items": [
+        {
+         "titulo": "De los misterios del antiguo Egipto a la Segunda Guerra Mundial: cinco libros de historia para regalar esta Navidad",
+         "url": "https://muyinteresante.okdiario.com/historia/libros-historia-regalar-navidad.html",
+         "fecha": "2026-12-26T11:25+01:00",
+         "resumen": "Los enigmas del antiguo Egipto, las contradicciones de los grandes monarcas y los episodios olvidados de la Segunda Guerra Mundial protagonizan estas cinco novedades editoriales.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/libros-historia-navidad-og.jpg",
+         "medio": "muyinteresante.okdiario.com"
+        },
+        {
+         "titulo": "De los neandertales a los grupos del Tardiglacial: dos hallazgos en Évreux reconstruyen casi 70.000 años de Prehistoria",
+         "url": "https://muyinteresante.okdiario.com/historia/ocupacion-neandertal-prehistoria-evreux.html",
+         "fecha": "2026-12-25T14:00+01:00",
+         "resumen": "Dos episodios de la Prehistoria, separados por milenios, permiten reconstruir la evolución del paisaje y la presencia humana en Normandía.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/Copia-de-o112-2-og.jpg",
+         "medio": "muyinteresante.okdiario.com"
+        },
+        {
+         "titulo": "Los belenes napolitanos que fascinaban a Carlos III en el siglo XVIII tenían figuras articuladas, ojos de cristal y alimentos hechos de cera",
+         "url": "https://muyinteresante.okdiario.com/historia/belen-napolitano-siglo-xviii-carlos-iii-origen-tradicion-navidad.html",
+         "fecha": "2026-12-25T12:34+01:00",
+         "resumen": "Los belenes napolitanos del siglo XVIII transformaron el nacimiento de Jesús en un minucioso retrato de la sociedad de su tiempo y conquistaron a la corte de Carlos III.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/belen-napolitano-navidad-og.jpg",
+         "medio": "muyinteresante.okdiario.com"
+        },
+        {
+         "titulo": "Durante 189 años los arqueólogos creyeron conocer la tumba de un faraón egipcio, pero la verdadera estaba bajo cinco metros de escombros",
+         "url": "https://muyinteresante.okdiario.com/historia/descubrimiento-camara-funeraria-faraon-sahura-piramide-abusir-egipto.html",
+         "fecha": "2026-12-25T09:47+01:00",
+         "resumen": "Una excavación en la pirámide de Sahura ha sacado a la luz su verdadera cámara funeraria, los restos de su sarcófago y las huellas de un antiguo saqueo.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/hallazgo-tumba-faraon-sahura-og.jpg",
+         "medio": "muyinteresante.okdiario.com"
+        },
+        {
+         "titulo": "Recuperan la inscripción fantasma del Coliseo: ¿y si fue el emperador Domiciano quien completó la construcción de la arena?",
+         "url": "https://muyinteresante.okdiario.com/historia/inscripcion-fantasma-coliseo-domiciano.html",
+         "fecha": "2026-12-24T14:00+01:00",
+         "resumen": "Un estudio con escáner láser revisa la inscripción perdida del Coliseo y plantea que pudo conmemorar las obras de Domiciano.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/Copia-de-o111-4-og.jpg",
+         "medio": "muyinteresante.okdiario.com"
+        },
+        {
+         "titulo": "Una goleta desapareció hace 114 años con 5.000 árboles de Navidad a bordo y parte de su cargamento sigue intacto bajo el agua",
+         "url": "https://muyinteresante.okdiario.com/historia/barco-hundido-1912-arboles-navidad-lago-michigan-rouse-simmons.html",
+         "fecha": "2026-12-24T10:04+01:00",
+         "resumen": "La arqueología subacuática ha permitido reconstruir la tragedia del Rouse Simmons, una goleta hundida en 1912 que todavía conserva parte de su singular cargamento navideño.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/goleta-arboles-navidad-og.jpg",
+         "medio": "muyinteresante.okdiario.com"
+        },
+        {
+         "titulo": "La Navidad más extravagante de la historia se vivió en la Inglaterra victoriana: desear felices fiestas podía incluir ranas criminales y hadas macabras",
+         "url": "https://muyinteresante.okdiario.com/historia/postales-navidad-victorianas-macabras.html",
+         "fecha": "2026-12-23T16:54+01:00",
+         "resumen": "Los británicos del siglo XIX podían felicitar la Navidad con unas ilustraciones tan extravagantes como perturbadoras que revelan su particular sentido del humor.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/postales-victorianas-navidad-og.jpg",
+         "medio": "muyinteresante.okdiario.com"
+        },
+        {
+         "titulo": "Los doce días más peligrosos de la Navidad: así protegían sus casas los pueblos balcánicos de los demonios karakondzhuli",
+         "url": "https://muyinteresante.okdiario.com/historia/creencia-espiritus-malignos-12-dias-navidad-balcanes.html",
+         "fecha": "2026-12-23T14:00+01:00",
+         "resumen": "Durante los doce días de Navidad, algunas comunidades balcánicas temían a criaturas nocturnas y recurrían a rituales para ahuyentarlas.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://muyinteresante.okdiario.com/wp-content/uploads/sites/5/2026/12/zinetmedia_El_karakondzhuli_en_el_bosque._Representacin_de_un_1c52ff35-f7d6-4bb5-9bd5-776a8ccdc4e0_0-og.jpg",
+         "medio": "muyinteresante.okdiario.com"
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"max_por_fuente\": 8, \"seccion\": \"prensa\", \"tipo\": \"rss\", \"url\": \"https://www.muyinteresante.com/historia/feed/\"}"
+      },
+      {
+       "nombre": "Julián Casanova (historiador)",
+       "tipo": "autor",
+       "web": "https://www.bing.com/news/search?q=%22Juli%C3%A1n+Casanova%22",
+       "items": [],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"buscar\": [\"\\\"Julián Casanova\\\"\", \"\\\"Julián Casanova\\\" historia\"], \"seccion\": \"prensa\", \"tipo\": \"autor\"}"
+      },
+      {
+       "nombre": "Francisco Martínez Hoyos (historiador)",
+       "tipo": "autor",
+       "web": "https://www.lavanguardia.com/historiayvida",
+       "items": [],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"buscar\": [\"\\\"Francisco Martínez Hoyos\\\"\", \"\\\"Martínez Hoyos\\\" site:lavanguardia.com\"], \"feeds\": [\"https://www.lavanguardia.com/rss/historiayvida.xml\"], \"seccion\": \"prensa\", \"tipo\": \"autor\"}"
+      },
+      {
+       "nombre": "The Conversation",
+       "tipo": "rss",
+       "web": "https://theconversation.com/es",
+       "items": [
+        {
+         "titulo": "Materiales para que la IA crezca con salud",
+         "url": "https://theconversation.com/materiales-para-que-la-ia-crezca-con-salud-293633",
+         "fecha": "2026-12-23T19:22+01:00",
+         "resumen": "La sostenibilidad de la IA dependerá de avances en semiconductores, materiales térmicos, recuperación del calor residual y reciclaje. El objetivo es minimizar el impacto ambiental sin frenar el progreso tecnológico.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://images.theconversation.com/files/775103/original/file-20261130-62-o8vv83.png?ixlib=rb-4.1.1&rect=0%2C353%2C1418%2C709&q=45&auto=format&w=1356&h=668&fit=crop",
+         "medio": "theconversation.com"
+        },
+        {
+         "titulo": "¿Gastar más en defensa? La opinión pública responde",
+         "url": "https://theconversation.com/gastar-mas-en-defensa-la-opinion-publica-responde-298960",
+         "fecha": "2026-12-23T18:51+01:00",
+         "resumen": "La OTAN ha acordado aumentar el gasto militar. ¿Qué opina la ciudadanía? Tras décadas de escaso apoyo, la opinión ha cambiado, pero ese cambio no implica un consenso a favor de gastar más en defensa.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://images.theconversation.com/files/779439/original/file-20261217-90-dgsayz.jpg?ixlib=rb-4.1.1&rect=0%2C513%2C6144%2C3072&q=45&auto=format&w=1356&h=668&fit=crop",
+         "medio": "theconversation.com"
+        },
+        {
+         "titulo": "Protonterapia pública: todo lo que la física aún puede aportar a la medicina",
+         "url": "https://theconversation.com/protonterapia-publica-todo-lo-que-la-fisica-aun-puede-aportar-a-la-medicina-298031",
+         "fecha": "2026-12-23T18:49+01:00",
+         "resumen": "España contará con sus primeros centros públicos de terapia de protones durante el primer trimestre de 2027, pero la física aún puede proporcionar muchas mejoras a esta técnica médica.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://images.theconversation.com/files/777824/original/file-20261210-62-93e7a1.png?ixlib=rb-4.1.1&rect=0%2C53%2C1919%2C959&q=45&auto=format&w=1356&h=668&fit=crop",
+         "medio": "theconversation.com"
+        },
+        {
+         "titulo": "Presupuestos europeos 2028-2034: ¿reparto de fondos o estrategia de futuro?",
+         "url": "https://theconversation.com/presupuestos-europeos-2028-2034-reparto-de-fondos-o-estrategia-de-futuro-299246",
+         "fecha": "2026-12-23T18:48+01:00",
+         "resumen": "Un presupuesto reparte dinero pero también orienta inversiones e impulsa nuevas capacidades. Europa negocia sus cuentas para 2028-2034 y prioriza competitividad, defensa, migraciones y su poder blando en el resto del mundo.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://images.theconversation.com/files/780153/original/file-20261223-62-zoo9m.jpg?ixlib=rb-4.1.1&rect=0%2C500%2C6000%2C3000&q=45&auto=format&w=1356&h=668&fit=crop",
+         "medio": "theconversation.com"
+        },
+        {
+         "titulo": "Esta Navidad, juguemos juntos: los beneficios de los juegos de mesa a cualquier edad",
+         "url": "https://theconversation.com/esta-navidad-juguemos-juntos-los-beneficios-de-los-juegos-de-mesa-a-cualquier-edad-298992",
+         "fecha": "2026-12-23T18:37+01:00",
+         "resumen": "Los juegos de mesa no son solo cosa de niños. Desde el entrenamiento de la memoria y cálculo mental hasta el fortalecimiento de la coordinación, incluir a los mayores en nuestras partidas aporta mucho más que un mero entretenimiento.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://images.theconversation.com/files/779611/original/file-20261218-76-wfp3xg.jpg?ixlib=rb-4.1.1&rect=0%2C490%2C3750%2C1875&q=45&auto=format&w=1356&h=668&fit=crop",
+         "medio": "theconversation.com"
+        },
+        {
+         "titulo": "Zoología y geografía de nuestras comilonas navideñas",
+         "url": "https://theconversation.com/zoologia-y-geografia-de-nuestras-comilonas-navidenas-299308",
+         "fecha": "2026-12-23T18:35+01:00",
+         "resumen": "Cada diciembre, las mesas y las tradiciones europeas reúnen a un buen grupo de especies animales. De pronto, nuestras festines navideños se convierten en toda una lección de zoología y geografía.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://images.theconversation.com/files/779747/original/file-20261219-76-ye9yx2.jpg?ixlib=rb-4.1.1&rect=0%2C0%2C4000%2C2000&q=45&auto=format&w=1356&h=668&fit=crop",
+         "medio": "theconversation.com"
+        },
+        {
+         "titulo": "¿Merece la pena aprender un idioma si traduce la IA? La diferencia entre comunicarse y entenderse",
+         "url": "https://theconversation.com/merece-la-pena-aprender-un-idioma-si-traduce-la-ia-la-diferencia-entre-comunicarse-y-entenderse-297430",
+         "fecha": "2026-12-23T18:34+01:00",
+         "resumen": "Los traductores instantáneos nos sacan de cualquier apuro, pero aprender un idioma entrena el cerebro y la empatía: ¿queremos prescindir de eso?",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://images.theconversation.com/files/777727/original/file-20261210-62-g85r8t.jpeg?ixlib=rb-4.1.1&rect=0%2C500%2C6000%2C3000&q=45&auto=format&w=1356&h=668&fit=crop",
+         "medio": "theconversation.com"
+        },
+        {
+         "titulo": "Vivir cerca de un volcán: cómo prepararnos e informar a la población antes, durante y después de una erupción",
+         "url": "https://theconversation.com/vivir-cerca-de-un-volcan-como-prepararnos-e-informar-a-la-poblacion-antes-durante-y-despues-de-una-erupcion-299504",
+         "fecha": "2026-12-23T18:16+01:00",
+         "resumen": "Los volcanes figuran entre las alertas más complejas que existen por la diversidad de fenómenos adversos que pueden desencadenar, desde la emisión de gases y cenizas a terremotos, inundaciones y tsunamis.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://images.theconversation.com/files/779915/original/file-20261221-76-qgxpij.jpg?ixlib=rb-4.1.1&rect=0%2C286%2C3025%2C1512&q=45&auto=format&w=1356&h=668&fit=crop",
+         "medio": "theconversation.com"
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"max_por_fuente\": 8, \"seccion\": \"prensa\", \"tipo\": \"rss\", \"url\": \"https://theconversation.com/es/articles.atom\"}"
+      }
+     ]
+    },
+    {
+     "titulo": "Cultura",
+     "fuentes": [
+      {
+       "nombre": "Jot Down · Cultura",
+       "tipo": "rss",
+       "web": "https://www.jotdown.es/",
+       "items": [
+        {
+         "titulo": "Canciones con historia: «Hunting the Wren», de Lankum",
+         "url": "https://www.jotdown.es/2026/12/hunting-the-wren-lankum/",
+         "fecha": "2026-12-26T07:00+01:00",
+         "resumen": "Para matar a un chochín, un pájaro que cabe en la mano y todavía te sobra la mitad de la longitud de los dedos, en Irlanda se organizaba una fiesta. Al chochín lo llaman en inglés de manera mucho menos cómica wren, y a unas mujeres que…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/Lankum.-Imagen-Rough-Trade-Records.-po.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "A la sombra del sol",
+         "url": "https://www.jotdown.es/2026/12/a-la-sombra-del-sol-eclipses-universo/",
+         "fecha": "2026-12-25T08:00+01:00",
+         "resumen": "Ilustraciones de Antonio J. Jiménez Este texto fue escrito para Arteuparte antes del eclipse total de Sol del 12 de agosto de 2026. Hemos conservado el texto en su perspectiva temporal original. La primera vez que oí hablar de un eclipse…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/Sombra-Sol-02po.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "Los caminos del Señor",
+         "url": "https://www.jotdown.es/2026/12/los-caminos-del-senor/",
+         "fecha": "2026-12-25T07:00+01:00",
+         "resumen": "En los años ochenta el mundo estuvo al borde de la guerra nuclear: las bombas caerían sobre nosotros y el ser humano desaparecería. Algunos sintieron pánico ante la posibilidad de que alguien apretara el botón, pero la mayoría de la gente…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/09/Los-caminos-del-Senor.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "¿Quién le quita el polvo al fantasma de la señora?",
+         "url": "https://www.jotdown.es/2026/12/fantasma-literatura-gotica-servicio-senora/",
+         "fecha": "2026-12-24T08:00+01:00",
+         "resumen": "Una de las pocas cuestiones relacionadas con el argumento de Jane Eyre en las que recuerdo haberme detenido a hacer cálculos es la de cuánto dinero ganaba la señora Poole. Me hubiese gustado averiguarlo por satisfacer una curiosidad que,…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/Mia-Wasikowska-como-Jane-Eyre-en-la-adaptacion-cinematografica-de-2011.-Imagen-de-BBC.-literatura-gotica-senora-fantasma-po.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "Gustavo Ariel Schwartz: «La condición humana consiste precisamente en creer en lo inútil y en concebir lo imposible»",
+         "url": "https://www.jotdown.es/2026/12/gustavo-ariel-schwartz-entrevista/",
+         "fecha": "2026-12-23T08:00+01:00",
+         "resumen": "El castellano reserva la palabra «mestizo» para lo que nace de la mezcla, y a Gustavo Ariel Schwartz le sienta como un guante. Este argentino, que se declara extranjero en todas partes y que paga ese precio contento, es a la vez un físico…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/Gustavo-Ariel-Schwartz-para-Jot-Down-po.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "Por favor, Francesca, abre la puerta. In memoriam: Clint Eastwood",
+         "url": "https://www.jotdown.es/2026/12/por-favor-francesca-abre-la-puerta-in-memoriam-clint-eastwood/",
+         "fecha": "2026-12-23T07:00+01:00",
+         "resumen": "Reconozco que soy una de esas mujeres que se ha pasado buena parte de su vida deseando que una señora de Iowa abandonase a su marido y a sus dos hijos. Y eso que el marido me caía bien. Era un hombre trabajador, cariñoso, razonablemente…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/the-bridges-of-madison-county_86ffee.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "El renacer de la historieta y el desaprovechamiento del ringardismo",
+         "url": "https://www.jotdown.es/2026/12/ringardismo-historieta-espanola/",
+         "fecha": "2026-12-23T07:00+01:00",
+         "resumen": "La Académie française, equivalente galo de nuestra RAE, define el término ringard como una palabra de origen incierto que, en su uso adjetival, se refiere a algo o alguien sin talento y anticuado, cutre, mediocre e incluso ridículo. Una…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/Francisco-Ibanez-en-una-entrevista-para-Jot-Down-en-2017.-Foto-de-Jorge-Quinoa.-ringardismo.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "El 10 sale más que el 9: Galileo, Huygens y la aritmética escondida en tres dados",
+         "url": "https://www.jotdown.es/2026/12/el-10-sale-mas-que-el-9-galileo-huygens-y-la-aritmetica-escondida-en-tres-dados/",
+         "fecha": "2026-12-23T05:37+01:00",
+         "resumen": "El 22 de agosto de 1669, Lodewijk Huygens escribió una carta a su hermano Christiaan en la que, después de ponerlo al corriente de los asuntos familiares y manifestarle su preocupación por la extravagante decisión de su anciano padre de…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/dadosbn-scaled.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "‘Ted Lasso’: psicología del maestro ignorante (1)",
+         "url": "https://www.jotdown.es/2026/12/ted-lasso-psicologia-maestro-ignorante-1/",
+         "fecha": "2026-12-22T07:43+01:00",
+         "resumen": "Introducción: el péndulo del cinismo La premisa de Ted Lasso no tiene ningún sentido. Lo pensé cuando leí la sinopsis de la serie al poco de su estreno y lo pensé tras ver el primer episodio unos años después. Por si no lo sabe usted, la…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/Ted-Lasso.-Imagen-de-Apple-TV.-1-po.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "Chaloner contra Newton… y viceversa",
+         "url": "https://www.jotdown.es/2026/12/chaloner-contra-newton-y-viceversa/",
+         "fecha": "2026-12-22T07:19+01:00",
+         "resumen": "Ir a la plaza Tyburn, aunque quedaba un poco lejos de Londres, era la excursión ideal los festivos en que se celebraban, desde hacía siglos, los logros de la justicia inglesa. En particular las ejecuciones HDQ, es decir: Hanged, Drawn and…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/The_Whig_Junto_1710bn.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "Yo fue otro",
+         "url": "https://www.jotdown.es/2026/12/yo-fue-otro/",
+         "fecha": "2026-12-22T07:00+01:00",
+         "resumen": "La sucesión de seres que hemos sido, ¿qué relación de parentesco tiene con los que somos? El lugar común —haciendo pie en una línea de Wordsworth que ya suena a sentencia, aspiración máxima de cualquier verso: «The Child is father of the…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/Detalle-de-portada-de-Vida-de-Arcadio.-Imagen-de-editorial-Peninsula.jpg",
+         "medio": "jotdown.es"
+        },
+        {
+         "titulo": "Indultar al padre (más allá de la resignación y del olvido)",
+         "url": "https://www.jotdown.es/2026/12/indultar-al-padre-mas-alla-de-la-resignacion-y-del-olvido/",
+         "fecha": "2026-12-21T07:00+01:00",
+         "resumen": "«Perdonar no significa olvidar, sino recordar sin dolor». François de La Rochefoucauld «Somos lo que hacemos con lo que hicieron con nosotros». Jean-Paul Sartre Con respecto a las ofensas y el perdón, hay dos tópicos muy difundidos cuya…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://www.jotdown.es/wp-content/uploads/2026/12/Louis-Calhern-y-James-Mason-como-Cesar-y-Brutoen-Julio-Cesar-de-Joseph-L.-Mankiewikz.-Imagen-de-MGM.jpg",
+         "medio": "jotdown.es"
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"prensa\", \"tipo\": \"rss\", \"url\": \"https://www.jotdown.es/feed/\"}"
+      },
+      {
+       "nombre": "20minutos · Cultura",
+       "tipo": "rss",
+       "web": "https://www.20minutos.es/cultura/",
+       "items": [
+        {
+         "titulo": "Polvo, Nebraska y misterio en 'La antídoto' de Karen Russell",
+         "url": "https://www.20minutos.es/cultura/blogs/motel-margot/polvo-nebraska-misterio-antidoto-karen-russell_7034342_0.html",
+         "fecha": "2026-12-26T06:33+01:00",
+         "resumen": "Cuatro personajes sumidos en el polvo de Nebraska, la gran depresión y la magia dispersa. 'Las uvas de la ira' se encuentra con 'Carrie'.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/09/08/6aa045547a9ae3-36287228.jpeg",
+         "medio": "20minutos.es"
+        },
+        {
+         "titulo": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'",
+         "url": "https://www.20minutos.es/musica/los-irish-guards-homenajean-clint-eastwood-con-inolvidable-musica-bueno-feo-malo_7077745_0.html",
+         "fecha": "2026-12-25T16:01+01:00",
+         "resumen": "Los Irish Guards homenajean a Clint Eastwood con la inolvidable música de 'El bueno, el feo y el malo'",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2e811eedc670-63509100.png",
+         "medio": "20minutos.es"
+        },
+        {
+         "titulo": "Lo mejor de la cultura pop en 2026 para Motel Margot",
+         "url": "https://www.20minutos.es/cultura/blogs/motel-margot/mejor-cultura-pop-2026-para-motel-margot_7072587_0.html",
+         "fecha": "2026-12-25T05:25+01:00",
+         "resumen": "En su búsqueda de la novela, americana, occidental, planetaria... a través de Fiesta, la primera gran obra del Hemingway.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1d248e3054f7-58386444.webp",
+         "medio": "20minutos.es"
+        },
+        {
+         "titulo": "Muere David Manzur, referente de la pintura colombiana, a los 97 años",
+         "url": "https://www.20minutos.es/cultura/muere-david-manzur-referente-pintura-colombiana-los-97-anos_7077629_0.html",
+         "fecha": "2026-12-24T16:41+01:00",
+         "resumen": "El artista murió por causas naturales en la localidad de Barichara, según el comunicado difundido por su equipo.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2d3beac3b918-49548471.jpeg",
+         "medio": "20minutos.es"
+        },
+        {
+         "titulo": "Snapdragon, el peligroso juego con fuego con el que los ingleses se divertían en Nochebuena",
+         "url": "https://www.20minutos.es/cultura/blogs/yaestaellistoquetodolosabe/snapdragon-peligroso-juego-con-fuego-con-que-los-ingleses-se-divertian-nochebuena_7075810_0.html",
+         "fecha": "2026-12-24T09:00+01:00",
+         "resumen": "Comer pasas en llamas sin quemarse fue uno de los entretenimientos familiares más populares de la Nochebuena inglesa durante siglos.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/20/6b27a93a092b88-37070928.png",
+         "medio": "20minutos.es"
+        },
+        {
+         "titulo": "Carlos del Amor publica 'Amarte': \"La palabra censura no es buena aliada ni de la cultura ni de la vida\"",
+         "url": "https://www.20minutos.es/libros/carlos-amor-publica-amarte-palabra-censura-no-es-buena-aliada-ni-cultura-ni-vida_7070730_0.html",
+         "fecha": "2026-12-24T07:23+01:00",
+         "resumen": "El periodista de La 1 completa su serie sobre una manera de entender el arte y hacerlo propio.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/22/6b2a61b20de358-93126952.r_d.1515-604-7199.jpeg",
+         "medio": "20minutos.es"
+        },
+        {
+         "titulo": "Mejores recuperaciones de 2026 para Motel Margot",
+         "url": "https://www.20minutos.es/cultura/blogs/motel-margot/mejores-recuperaciones-2026-para-motel-margot_7072713_0.html",
+         "fecha": "2026-12-24T05:16+01:00",
+         "resumen": "Tebeos, novelas y biografías actualizadas en 2026",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/13/6b1dd23520b431-40832083.jpeg",
+         "medio": "20minutos.es"
+        },
+        {
+         "titulo": "Antonio Banderas canta a la Navidad en un concierto en Málaga que quiere convertir en \"tradición\"",
+         "url": "https://www.20minutos.es/musica/antonio-banderas-canta-navidad-un-concierto-malaga-que-quiere-convertir-tradicion_7077384_0.html",
+         "fecha": "2026-12-23T20:28+01:00",
+         "resumen": "Las funciones se realizarán entre el 25 y el 28 de diciembre y en el repertorio habrá villancicos tradicionales españoles, clásicos americanos y obras de composición propia.",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/23/6b2c1fb7deee13-12660820.r_d.941-699-10000.jpeg",
+         "medio": "20minutos.es"
+        }
+       ],
+       "descartados_pago": 0,
+       "error": null,
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"max_por_fuente\": 8, \"seccion\": \"prensa\", \"tipo\": \"rss\", \"url\": \"https://www.20minutos.es/rss/cultura/\"}"
+      }
+     ]
+    },
+    {
+     "titulo": "Arte y música",
+     "fuentes": [
+      {
+       "nombre": "Yorokobu · creatividad y diseño",
+       "tipo": "rss",
+       "web": "https://www.yorokobu.es/",
+       "items": [
+        {
+         "titulo": "Estos son los libros que más nos han gustado en 2026",
+         "url": "https://yorokobu.es/los-libros-mas-nos-han-gustado-en-2026/",
+         "fecha": "2026-12-24T10:16+01:00",
+         "resumen": "A lo largo del año os hemos ido recomendando novedades editoriales en nuestra newsletter. Algunos libros nos han dado pie a escribir sobre temas que nos interesan y, en otras ocasiones, han sido esos temas los que nos han llevado hasta…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://yorokobu.b-cdn.net/wp-content/uploads/2026/12/shutterstock_2559600837-scaled-e1798057207475.webp",
+         "medio": "yorokobu.es"
+        },
+        {
+         "titulo": "Humanizados por la IA",
+         "url": "https://yorokobu.es/humanizados-por-la-ia/",
+         "fecha": "2026-12-23T11:15+01:00",
+         "resumen": "Cuando me dirijo en mayúsculas a la IA (le grito), me siento un poco mal. A veces, también, cuando no le doy las gracias. Creo que es porque me he tragado esa tontería de que algún día vendrá hacia nosotros, furiosa, en forma de…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://yorokobu.b-cdn.net/wp-content/uploads/2026/12/shutterstock_1568463463-scaled-e1798020375414.webp",
+         "medio": "yorokobu.es"
+        },
+        {
+         "titulo": "De tal cepa tal sarmiento: presume de las palabras que solo se entienden en tu pueblo",
+         "url": "https://yorokobu.es/de-tal-cepa-tal-sarmiento/",
+         "fecha": "2026-12-21T12:42+01:00",
+         "resumen": "Zangona. Para alguien con raíces en el pueblo toledano de Corral de Almaguer, la palabra de arriba no necesita demasiadas explicaciones. Fuera de allí, la cosa cambia. Basta pronunciarla en Madrid, por ejemplo, para descubrir que lo que…",
+         "audio": "",
+         "duracion": "",
+         "duracion_s": 0,
+         "imagen": "https://yorokobu.b-cdn.net/wp-content/uploads/2026/12/zangona-e1797851600352.webp",
+         "medio": "yorokobu.es"
+        }
+       ],
+       "descartados_pago": 1,
+       "error": null,
+       "motivos_descarte": {
+        "la página muestra un aviso de suscripción": 1
+       },
+       "firma": "{\"_global\": [12, [\"msn.com\", \"news.google.com\", \"yahoo.com\", \"flipboard.com\"], [\"contenido exclusivo para suscriptores\", \"exclusivo para suscriptores\", \"solo para suscriptores\", \"sólo para suscriptores\", \"este contenido es exclusivo\", \"artículo exclusivo para\", \"hazte suscriptor para seguir leyendo\", \"suscríbete para seguir leyendo\", \"seguir leyendo por 0\"], true], \"seccion\": \"prensa\", \"tipo\": \"rss\", \"url\": \"https://www.yorokobu.es/feed/\"}"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
