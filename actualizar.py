@@ -12,6 +12,7 @@ from __future__ import annotations
 import html
 import json
 import re
+import socket
 import sys
 import threading
 import time
@@ -466,6 +467,39 @@ def dias_visibles(ajustes: dict) -> int:
     return int(ajustes.get("dias_visibles", ajustes.get("dias_manual", 7)))
 
 
+def ultimo_hito(ajustes: dict) -> datetime:
+    """Fecha y hora de la última actualización diaria que «tocaba» (hoy a la hora fijada,
+    o ayer si hoy aún no ha llegado)."""
+    h, m = (int(x) for x in ajustes.get("hora_automatica", "07:00").split(":"))
+    ahora = datetime.now(TZ_LOCAL)
+    hito = ahora.replace(hour=h, minute=m, second=0, microsecond=0)
+    return hito - timedelta(days=1) if hito > ahora else hito
+
+
+def toca_automatica(ruta: Path | None = None) -> bool:
+    """¿Falta la actualización de hoy? También si el PC estaba apagado o dormido a esa hora."""
+    ruta = ruta or CONTENIDO
+    try:
+        ajustes = cargar_config().get("ajustes", {})
+        datos = json.loads(ruta.read_text(encoding="utf-8")) if ruta.exists() else {}
+        ultima = datos.get("actualizado")
+        return not ultima or datetime.fromisoformat(ultima) < ultimo_hito(ajustes)
+    except Exception:  # noqa: BLE001 — ante la duda, actualizar
+        return True
+
+
+def esperar_red(intentos: int = 10, pausa: int = 30) -> bool:
+    """Al despertar el PC la red tarda un poco: espera hasta ~5 minutos a que haya conexión."""
+    for i in range(intentos):
+        try:
+            socket.create_connection(("api.rtve.es", 443), timeout=8).close()
+            return True
+        except OSError:
+            if i < intentos - 1:
+                time.sleep(pausa)
+    return False
+
+
 # ───────────────────────────── acumulación ─────────────────────────────────
 def firma(f: dict, ajustes: dict) -> str:
     """Huella de la configuración de una fuente: si cambia, no se reutiliza lo anterior."""
@@ -524,9 +558,13 @@ def actualizar(automatica: bool = False, progreso=None, compartida: bool = False
     hechas = 0
     lock = threading.Lock()
 
+    recien_traidas: list[int] = []
+
     def tarea(f):
         nonlocal hechas
         r = procesar_fuente(f, ajustes, desde, hasta, cache)
+        with lock:
+            recien_traidas.append(len(r["items"]))  # antes de sumar lo de otros días
         r["firma"] = firma(f, ajustes)
         previa = previas.get(f["nombre"])
         if previa and previa.get("firma") == r["firma"]:
@@ -542,6 +580,11 @@ def actualizar(automatica: bool = False, progreso=None, compartida: bool = False
         progreso(0, len(fuentes), "")
     with ThreadPoolExecutor(max_workers=8) as pool:
         resultados = list(pool.map(tarea, fuentes))
+
+    # Sin conexión ninguna fuente trae nada nuevo (con decenas de fuentes y 7 días, con red
+    # eso no pasa): no se guarda, para no dar por hecha la actualización del día.
+    if fuentes and sum(recien_traidas) == 0:
+        raise RuntimeError("ninguna fuente trajo nada (¿sin conexión?); no se guarda nada")
 
     secciones = []
     for clave, titulo in nombres_seccion.items():
@@ -580,10 +623,23 @@ if __name__ == "__main__":
         sys.stdout.reconfigure(encoding="utf-8")
     auto = "--automatica" in sys.argv
     comp = "--compartida" in sys.argv
+    # --si-toca: lo usa la tarea de Windows, que también salta al encender, iniciar sesión o
+    # desbloquear el PC; solo actualiza si aún falta la actualización de hoy.
+    if "--si-toca" in sys.argv:
+        if not toca_automatica(CONTENIDO_COMPARTIDA if comp else CONTENIDO):
+            print("Ya está al día.")
+            sys.exit(0)
+        if not esperar_red():
+            print("Sin conexión: se intentará la próxima vez.")
+            sys.exit(0)
     d = actualizar(auto, lambda h, t, n: print(f"[{h}/{t}] {n}") if n else None, compartida=comp)
     total = sum(len(f["items"]) for s in d["secciones"] for g in s["grupos"] for f in g["fuentes"])
     print(f"Listo: {total} entradas guardadas en {CONTENIDO_COMPARTIDA if comp else CONTENIDO}")
     if auto and not comp:
-        # En tu ordenador, tras la actualización diaria: lleva tus cambios a la versión compartida.
-        from publicar import publicar
-        print("Versión compartida:", publicar())
+        # En tu ordenador, tras la actualización diaria: lleva tus cambios a la versión compartida
+        # y pide a GitHub que la actualice ya (su tarea programada llega con horas de retraso).
+        from publicar import lanzar_compartida, publicar
+        resultado = publicar()
+        print("Versión compartida:", resultado)
+        if resultado != "publicado":  # al subir cambios GitHub ya se pone en marcha solo
+            print("Versión compartida:", lanzar_compartida())

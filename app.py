@@ -43,6 +43,10 @@ def lanzar_actualizacion(automatica: bool) -> bool:
     def trabajo():
         try:
             A.actualizar(automatica, progreso)
+            if automatica:  # como la tarea de Windows: que la versión compartida no espere a GitHub
+                from publicar import lanzar_compartida, publicar
+                if publicar() != "publicado":
+                    lanzar_compartida()
         except Exception as e:  # noqa: BLE001
             estado["error"] = f"{type(e).__name__}: {e}"
             print("Error al actualizar:", e, file=sys.stderr)
@@ -53,27 +57,12 @@ def lanzar_actualizacion(automatica: bool) -> bool:
     return True
 
 
-# ───────────────────────────── programación semanal ────────────────────────
-def ultimo_hito(ajustes: dict) -> datetime:
-    """Fecha/hora de la última actualización diaria que «tocaba»."""
-    h, m = (int(x) for x in ajustes.get("hora_automatica", "07:00").split(":"))
-    ahora = datetime.now(A.TZ_LOCAL)
-    hito = ahora.replace(hour=h, minute=m, second=0, microsecond=0)
-    if hito > ahora:
-        hito -= timedelta(days=1)
-    return hito
-
-
+# ───────────────────────────── programación diaria ─────────────────────────
 def toca_automatica() -> bool:
-    try:
-        ajustes = A.cargar_config().get("ajustes", {})
-        datos = json.loads(A.CONTENIDO.read_text(encoding="utf-8")) if A.CONTENIDO.exists() else {}
-    except Exception:  # noqa: BLE001
-        return False
-    # Si después de la hora de hoy ya hubo alguna actualización (automática o
-    # manual), no se repite; si no, toca (también si el PC estaba apagado a esa hora).
-    ultima = datos.get("actualizado")
-    return bool(datos) and (not ultima or datetime.fromisoformat(ultima) < ultimo_hito(ajustes))
+    # Si después de la hora de hoy ya hubo alguna actualización (automática o manual),
+    # no se repite; si no, toca (también si el PC estaba apagado o dormido a esa hora).
+    # Sin contenido todavía, main() ya lanza la primera recopilación.
+    return A.CONTENIDO.exists() and A.toca_automatica()
 
 
 def programador():
@@ -126,7 +115,7 @@ class Manejador(SimpleHTTPRequestHandler):
             return self._json({"secciones": [], "actualizado": None})
         if self.path.startswith("/api/estado"):
             ajustes = A.cargar_config().get("ajustes", {})
-            proxima = ultimo_hito(ajustes) + timedelta(days=1)
+            proxima = A.ultimo_hito(ajustes) + timedelta(days=1)
             return self._json({**estado, "proxima_automatica": proxima.isoformat(timespec="minutes")})
         return super().do_GET()
 
