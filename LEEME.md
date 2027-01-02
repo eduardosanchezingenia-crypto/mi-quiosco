@@ -28,9 +28,12 @@ Tu resumen de los últimos 7 días de podcasts, radio, vídeo y columnas, con en
 - **A mano:** botón **«Actualizar ahora»** (recoge los últimos 7 días).
 - **Automático, cada día a las 07:00:** en silencio (sin ventanas ni avisos) recoge los últimos 7 días.
   El contenido de más de 7 días desaparece de la página, así que siempre hay más o menos la misma cantidad.
-  - Con la app abierta, se hace sola. Si el ordenador estaba apagado a esa hora, se hace al encenderlo o al abrir la app.
+  - Con la app abierta, se hace sola. Si el ordenador estaba apagado o dormido a esa hora, se pone al
+    día en cuanto vuelves: al iniciar sesión, al desbloquearlo o al abrir la app (espera a que haya red;
+    sin conexión no guarda nada y lo reintenta la próxima vez).
   - Funciona **aunque la app esté cerrada** gracias a una tarea del Programador de tareas de Windows
-    (la crea `programar_diaria.ps1`; basta con ejecutarla una vez).
+    (la crea `programar_diaria.ps1`; basta con ejecutarla una vez). La hora es la local: si cambias de
+    zona horaria, sigue siendo a las 7 de donde estés.
     Para quitarla: `powershell -ExecutionPolicy Bypass -File programar_diaria.ps1 -Quitar`.
   - Los días que se conservan (`dias_visibles`) y la hora (`hora_automatica`) se cambian en `fuentes.toml`.
 - **Acumula:** cada actualización conserva lo ya recogido que siga dentro de los 7 días, aunque el feed
@@ -55,7 +58,9 @@ chip de tema y el sello «Recomienda edulinchi» en la portada. En tu ventana no
 
 - **Enlace para compartir:** https://eduardosanchezingenia-crypto.github.io/mi-quiosco/
   (repositorio: https://github.com/eduardosanchezingenia-crypto/mi-quiosco).
-  No depende de tu ordenador: GitHub la recopila cada mañana hacia las 7 y la publica.
+  En cuanto tu PC hace su actualización de la mañana, pide a GitHub que actualice también esta
+  (tarda ~1 minuto). Si tu PC está apagado, GitHub lo hace igualmente por su cuenta, pero su tarea
+  programada suele llegar con bastantes horas de retraso (a mediodía o por la tarde).
   Si un día falla, en el repositorio → «Actions» → «Actualizar y publicar» → «Run workflow». Quien la abra en Chrome/Edge puede instalarla como app (icono de instalar en la barra de
   direcciones, o en el móvil «Añadir a pantalla de inicio»). Cada persona tiene sus propias
   «nuevas», lo ya abierto y por dónde iba en cada audio.
